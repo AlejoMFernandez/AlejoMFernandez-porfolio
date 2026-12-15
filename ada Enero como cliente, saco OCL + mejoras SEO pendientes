@@ -1,0 +1,40 @@
+ 404.html                           |   4 [32m++[m
+ build.js                           |  75 [32m+++++++++++++++++++++++++[m[31m----[m
+ diseno-web-restaurantes/index.html |  18 [32m++++[m[31m---[m
+ favicon.ico                        | Bin [31m0[m -> [32m4074[m bytes
+ img/icon-192.png                   | Bin [31m0[m -> [32m13294[m bytes
+ img/logos/enero.svg                |   1 [32m+[m
+ index.html                         |  78 [32m+++++++++++++++[m[31m---------------[m
+ js/data.js                         |  24 [32m+++++[m[31m-----[m
+ js/main.js                         |  10 [32m++[m[31m--[m
+ llms.txt                           |  51 [32m++++++++++++++++++++[m
+ proyectos/alacena/index.html       |  10 [32m++[m[31m--[m
+ proyectos/ariana/index.html        |  16 [32m++++[m[31m---[m
+ proyectos/bodega/index.html        |  12 [32m+++[m[31m--[m
+ proyectos/bodegon/index.html       |  10 [32m++[m[31m--[m
+ proyectos/condor/index.html        |  16 [32m++++[m[31m---[m
+ proyectos/enero/index.html         |  95 [32m+++++++++++++++++++++++++++++++++++++[m
+ proyectos/fede/index.html          |  12 [32m+++[m[31m--[m
+ proyectos/franza/index.html        |  12 [32m+++[m[31m--[m
+ proyectos/fulvo/index.html         |  12 [32m+++[m[31m--[m
+ proyectos/granozero/index.html     |  16 [32m++++[m[31m---[m
+ proyectos/index.html               |  66 [32m++++++++++++++[m[31m------------[m
+ proyectos/inkmanager/index.html    |  16 [32m++++[m[31m---[m
+ proyectos/lpr/index.html           |  12 [32m+++[m[31m--[m
+ proyectos/maravela/index.html      |   6 [32m++[m[31m-[m
+ proyectos/meat/index.html          |  10 [32m++[m[31m--[m
+ proyectos/ocl/index.html           |  90 [32m++[m[31m---------------------------------[m
+ proyectos/oss/index.html           |  12 [32m+++[m[31m--[m
+ proyectos/paozito/index.html       |   6 [32m++[m[31m-[m
+ proyectos/pepe/index.html          |   4 [32m++[m
+ proyectos/pintor/index.html        |  12 [32m+++[m[31m--[m
+ proyectos/polyfuse/index.html      |  16 [32m++++[m[31m---[m
+ proyectos/puraa/index.html         |  18 [32m++++[m[31m---[m
+ proyectos/trama/index.html         |  16 [32m++++[m[31m---[m
+ proyectos/tramaestudio/index.html  |  10 [32m++[m[31m--[m
+ proyectos/weiss/index.html         |   6 [32m++[m[31m-[m
+ site.webmanifest                   |  22 [32m+++++++++[m
+ sitemap.xml                        |  52 [32m++++++++++[m[31m----------[m
+ src/paginas.js                     |   6 [32m+[m[31m--[m
+ vercel.json                        |   1 [32m+[m
+ 39 files changed, 553 insertions(+), 300 deletions(-)
