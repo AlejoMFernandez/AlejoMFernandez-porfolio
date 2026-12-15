@@ -32,6 +32,10 @@
   const plainClick = e => !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1);
   const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
+  /* mismo texto alternativo que genera build.js */
+  const lower1 = s => (/^\p{Lu}\p{Ll}/u.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
+  const logoAlt = p => (lang === 'en' ? `${p.name} logo, ${lower1(L(p.kind))}` : `Logo de ${p.name}, ${lower1(L(p.kind))}`).replace(/"/g, '&quot;');
+
   function tileHTML(p) {
     const mono = p.mono || p.logo;
     return `<a class="tile${p.group === 'featured' ? ' tile--wide' : ''}${isDemo(p) ? ' tile--demo' : ''} reveal" href="${caseUrl(p)}" data-id="${p.id}" style="--brand:${p.brand}" data-ink="${p.ink}">
@@ -39,7 +43,7 @@
       <span class="tile__top"><span class="tile__kind">${p.group === 'featured' ? t('tile.featured') : L(p.kind)}</span><span class="tile__status${isDemo(p) ? ' is-demo' : ''}">${isDemo(p) ? demoBadge() + (restStatus(p) ? ` <span class="tile__substatus">${restStatus(p)}</span>` : '') : statusText(p)}</span></span>
       <span class="tile__logos${p.round ? ' is-round' : ''}" aria-hidden="true">
         <img class="tile__logo tile__logo--mono" src="${mono}" alt="" loading="lazy">
-        <img class="tile__logo tile__logo--color" src="${p.logo}" alt="" loading="lazy">
+        <img class="tile__logo tile__logo--color" src="${p.logo}" alt="${logoAlt(p)}" loading="lazy">
       </span>
       <span class="tile__name">${p.name}</span>
       <span class="tile__cta"><span>${t('tile.view')}</span>${arrow}</span>
@@ -48,7 +52,7 @@
 
   function rowHTML(p) {
     const logo = p.logo
-      ? `<img src="${p.logo}" alt="" loading="lazy">`
+      ? `<img src="${p.logo}" alt="${logoAlt(p)}" loading="lazy">`
       : `<span class="row__textlogo">${p.name}</span>`;
     return `<li class="reveal"><a class="row" href="${caseUrl(p)}" data-id="${p.id}">
       <span class="row__logo" aria-hidden="true">${logo}</span>
@@ -61,7 +65,7 @@
 
   function ribbonHTML() {
     const items = (window.RIBBON || []).map(id => P.find(p => p.id === id)).filter(p => p && p.logo);
-    const one = (p, dup) => `<a class="ribbon__item" href="${caseUrl(p)}" data-id="${p.id}" ${dup ? 'aria-hidden="true" tabindex="-1"' : `aria-label="${p.name}"`}><img src="${p.ribbon || p.mono || p.logo}" alt="" loading="lazy"></a>`;
+    const one = (p, dup) => `<a class="ribbon__item" href="${caseUrl(p)}" data-id="${p.id}" ${dup ? 'aria-hidden="true" tabindex="-1"' : `aria-label="${p.name}"`}><img src="${p.ribbon || p.mono || p.logo}" alt="${dup ? '' : logoAlt(p)}" loading="lazy"></a>`;
     return items.map(p => one(p)).join('') + items.map(p => one(p, true)).join('');
   }
 

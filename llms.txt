@@ -1,0 +1,51 @@
+# Alejo Martín Fernández · Diseño y desarrollo web a medida
+
+> Desarrollador web freelance de Buenos Aires, Argentina. Diseño y programo sitios web a medida para restaurantes, cafés, hoteles, posadas y marcas con identidad de Argentina y Brasil. Cada web nace de la marca, no de una plantilla: diseño único, pensado primero para el celular, con reservas online, pedidos con Mercado Pago y carta editable cuando el negocio lo necesita.
+
+- Atiendo en español, portugués e inglés, por escrito o por WhatsApp.
+- Precios públicos: pago inicial desde USD 390 (Identidad), USD 690 (Funcional: reservas o pedidos con Mercado Pago) o USD 990 (Completa: reservas, pedidos, carta editable y panel propio), más un abono mensual que cubre hosting, base de datos y mantenimiento. Sin comisiones por pedido.
+- Contacto: WhatsApp https://wa.me/5491125237915 · fernandezmalejo@gmail.com · Instagram y TikTok @alejomf.dev
+
+## Páginas principales
+
+- [Inicio](https://alejomfernandez.com.ar/): presentación, proyectos, planes y precios, contacto.
+- [Proyectos](https://alejomfernandez.com.ar/proyectos): los 23 proyectos, uno por página.
+- [Diseño web para restaurantes](https://alejomfernandez.com.ar/diseno-web-restaurantes): servicio, ejemplos, precios y preguntas frecuentes.
+
+## Clientes
+
+Sitios hechos por encargo para negocios reales.
+
+- [PURAA](https://alejomfernandez.com.ar/proyectos/puraa): Cosmética natural y cursos online, Argentina. Tienda online de cosmética natural con cursos. Me ocupo del sitio y de los cambios que pide la clienta. Web: https://puraa.com.ar
+- [FRANZA](https://alejomfernandez.com.ar/proyectos/franza): Constructora civil e industrial, CABA y GBA. Constructora con más de 15 años de oficio. Rediseñé su web con una estética nueva, negro y dorado, donde cada obra se ve con su ficha, sus fotos y su antes y después. Web: https://franza.com.ar
+- [Pousada Enero](https://alejomfernandez.com.ar/proyectos/enero): Posada frente al mar, Maragogi, Brasil. Posada pé na areia en Maragogi, con 28 suites y restaurante propio. En noviembre de 2026 reformé su sitio viejo: una web nueva, en tres idiomas, con reserva directa desde el sitio. Web: https://www.eneromaragogi.com.br/
+- [Federico Fernández](https://alejomfernandez.com.ar/proyectos/fede): Portfolio · editor de audio, Buenos Aires. Portfolio para un editor y postproductor de audio que trabajó en producciones para Netflix y Mundoloco CGI. Pensado como una hoja de cues, con modo claro y oscuro. Web: https://federicoafernandez.vercel.app
+- [Refugio del Pintor](https://alejomfernandez.com.ar/proyectos/pintor): Alojamiento, Tilcara, Jujuy. Refugio de pueblo en la Quebrada de Humahuaca. Su primera web: una landing clara para conocer el lugar y consultar. Web: https://elrefugiodelpintor.com/
+- [ArianaDeViaje](https://alejomfernandez.com.ar/proyectos/ariana): Agencia de viajes, Argentina. Web de agencia de viajes con e-commerce integrado. Todavía en desarrollo.
+
+## Demos web
+
+Propuestas que diseñé por iniciativa propia para negocios reales, para mostrarles cómo podría verse su sitio. No son clientes.
+
+- [Pãozito](https://alejomfernandez.com.ar/proyectos/paozito): Pão delícia, Salvador, Bahía · 3 locales. Una web lúdica y fiel a la marca para la casa de pão delícia de Salvador. Los sabores aparecen como stickers y el menú se reacomoda cuando lo recorrés. Web: https://paozito.vercel.app/
+- [Maravela](https://alejomfernandez.com.ar/proyectos/maravela): Cocina autoral, Iate Clube Pajuçara, Maceió. Restaurante de cocina autoral en el Iate Clube Pajuçara. Una web luminosa, con arcos y celeste, que muestra la mesa puesta y a todo el equipo de chefs. Web: https://maravela-iate.vercel.app/
+- [Bodega do Sertão](https://alejomfernandez.com.ar/proyectos/bodega): Comida nordestina, lojinha y vinos, Maceió. Restaurante, almacén y vinoteca con una identidad muy fuerte. La web arranca en su fachada con la tetera gigante y usa etiquetas de papel rasgado y los videos de su Instagram. Web: https://bodega-do-sertao.vercel.app/
+- [La Panera Rosa](https://alejomfernandez.com.ar/proyectos/lpr): Casual dining non stop, Buenos Aires + franquicias. Una cadena rosa con muchas sucursales. Propuse una web nueva para toda la marca, moderna y simple de recorrer, que reemplaza a su sitio actual. Web: https://la-panera-rosa.vercel.app/
+- [Weiss](https://alejomfernandez.com.ar/proyectos/weiss): Hamburguesas caseras, Argentina, Uruguay y México. Hamburguesas caseras de la Patagonia, con locales en tres países. Una web con mucha personalidad donde las fotos de sus burgers son las protagonistas. Web: https://weiss-burger.vercel.app/
+- [ÖSS Kaffe](https://alejomfernandez.com.ar/proyectos/oss): Café de especialidad, Café al paso · varios locales. Café de especialidad al paso. Una web ágil y colorida que gira alrededor de su logo, pensada para leerse rápido desde el celular. Web: https://oss-kaffe.vercel.app/
+- [La Alacena Pastificio](https://alejomfernandez.com.ar/proyectos/alacena): Pastificio y salumería, Buenos Aires. Casa de pastas frescas con una estética muy cuidada. La web toma su tipografía, sus colores y sus fotos para mostrar el obrador, la carta y el almacén. Web: https://laalacenapastificio.vercel.app/
+- [Meat & Grill](https://alejomfernandez.com.ar/proyectos/meat): Hamburguesas y sánguches, Retiro, CABA. Hamburguesería de estilo yankee en Retiro. Una web ruidosa y divertida, con el rojo ketchup de la marca, sus fotos de producto y el humor de sus publicaciones. Web: https://meat-and-grill.vercel.app/
+- [Pepe Di Roma](https://alejomfernandez.com.ar/proyectos/pepe): Casa de pastas, Buenos Aires. Casa de pastas con un rojo y una tipografía inconfundibles. La web cuenta cómo se arma cada pasta y lleva directo a reservar por WhatsApp. Web: https://pepediroma.vercel.app/
+- [Bodegón Devoto](https://alejomfernandez.com.ar/proyectos/bodegon): Bodegón porteño, Villa Devoto, Buenos Aires. Bodegón de barrio con una identidad muy marcada: el mozo de su sello, las mesas bordó y el rosa viejo. La web lleva todo eso a la pantalla y suma la carta completa y reservas online. Web: https://bodegon-devoto.vercel.app/
+
+## Proyectos propios
+
+Apps, juegos y experimentos propios.
+
+- [FULVO](https://alejomfernandez.com.ar/proyectos/fulvo): App de fútbol gamificada, Argentina. Micro juegos para aprender fútbol jugando. Cada partida suma XP, sube de nivel y te posiciona en un ranking para competir con otros. Web: https://fulvo.com.ar
+- [Grano Zero](https://alejomfernandez.com.ar/proyectos/granozero): PWA para aprender café, Proyecto propio. Una app instalable para aprender café de cero, paso a paso. Web: https://granozerocafe.vercel.app/
+- [Refugio del Cóndor](https://alejomfernandez.com.ar/proyectos/condor): Alojamiento · ejercicio estético, Bariloche (ficticio). Web de un alojamiento ficticio en Bariloche para explorar una estética cálida y de montaña. Web: https://refugio-condor.vercel.app/
+- [TRAMA Estudio](https://alejomfernandez.com.ar/proyectos/tramaestudio): Estudio de arquitectura · animación, Buenos Aires (ficticio). Un estudio de arquitectura ficticio para probar animaciones: espacios que se construyen ante tus ojos mientras scrolleás. Web: https://trama-estudio.vercel.app/
+- [Trama](https://alejomfernandez.com.ar/proyectos/trama): Generador de mandalas, Proyecto propio. Una herramienta para dibujar mandalas y arte geométrico con simetría, paletas y distintos modos de dibujo. Web: https://caleidodraw.vercel.app/
+- [POLYFUSE](https://alejomfernandez.com.ar/proyectos/polyfuse): Puzzle geométrico, Proyecto propio. Un juego de puzzle: fusionás polígonos, sumás lados y tratás de llegar al círculo. Web: https://polyfusegame.vercel.app/
+- [InkManager](https://alejomfernandez.com.ar/proyectos/inkmanager): App para tatuadores, Proyecto propio. Una app de gestión pensada para tatuadores. En desarrollo.

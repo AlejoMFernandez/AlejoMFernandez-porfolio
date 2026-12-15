@@ -9,7 +9,7 @@ window.I18N = {
     'hero.status': 'Disponible para proyectos',
     'hero.title': 'Diseño webs a medida|para negocios|con identidad.',
     'meta.title': 'Diseño y desarrollo web a medida en Buenos Aires | Alejo Martín Fernández',
-    'meta.desc': 'Desarrollador web freelance en Buenos Aires. Sitios únicos para restaurantes, cafés, hoteles y marcas de Argentina y Brasil, con reservas, pedidos y carta editable. Mirá los proyectos y escribime.',
+    'meta.desc': 'Desarrollador web freelance en Buenos Aires. Webs únicas, a medida y sin plantillas para restaurantes, cafés, hoteles y marcas con identidad. Desde USD 390.',
     'hero.sub': 'Diseño y desarrollo sitios únicos para marcas de Argentina y Brasil. Cada web nace de la marca, no de una plantilla.',
     'hero.cta1': 'Ver proyectos', 'hero.cta2': 'Escribime por WhatsApp',
     'hero.role': 'Desarrollador web · Buenos Aires',
@@ -116,7 +116,7 @@ window.POSTS = [
   { url: 'https://instagram.com/alejomf.dev', img: '', brand: '#EE8FA4', logo: 'img/logos/lpr.webp' }
 ];
 
-window.RIBBON = ['fulvo', 'paozito', 'puraa', 'maravela', 'franza', 'ocl', 'bodega', 'pintor', 'lpr', 'alacena', 'ariana', 'meat', 'weiss', 'fede', 'oss', 'pepe', 'bodegon', 'granozero', 'tramaestudio', 'trama', 'polyfuse', 'condor'];
+window.RIBBON = ['fulvo', 'paozito', 'puraa', 'maravela', 'franza', 'enero', 'bodega', 'pintor', 'lpr', 'alacena', 'ariana', 'meat', 'weiss', 'fede', 'oss', 'pepe', 'bodegon', 'granozero', 'tramaestudio', 'trama', 'polyfuse', 'condor'];
 
 window.PROJECTS = [
   {
@@ -334,19 +334,19 @@ window.PROJECTS = [
     stack: ['PHP']
   },
   {
-    id: 'ocl', name: 'OCL OneCoreLAB', group: 'client', status: ['client'], url: 'https://onecorelab.vercel.app/',
-    brand: '#0B0C0B', ink: 'light', logo: 'img/logos/ocl.webp',
-    kind: { es: 'Fabricación aditiva industrial', pt: 'Manufatura aditiva industrial', en: 'Industrial additive manufacturing' },
-    place: { es: 'Argentina', pt: 'Argentina', en: 'Argentina' },
+    id: 'enero', name: 'Pousada Enero', group: 'client', status: ['client'], year: 2026, url: 'https://www.eneromaragogi.com.br/',
+    brand: '#F7F2E8', ink: 'dark', logo: 'img/logos/enero.svg', round: true,
+    kind: { es: 'Posada frente al mar', pt: 'Pousada pé na areia', en: 'Beachfront inn' },
+    place: { es: 'Maragogi, Brasil', pt: 'Maragogi, Alagoas', en: 'Maragogi, Brazil' },
     desc: {
-      es: 'Impresión 3D industrial, escaneo 3D e ingeniería inversa para fabricar repuestos y piezas a medida. Amplié su identidad: la línea abierta del logo se vuelve el hilo que recorre toda la web.',
-      pt: 'Impressão 3D industrial, escaneamento 3D e engenharia reversa para fabricar peças de reposição e sob medida. Ampliei a identidade: a linha aberta do logo vira o fio que percorre todo o site.',
-      en: 'Industrial 3D printing, 3D scanning and reverse engineering to make spare and custom parts. I expanded their identity: the open line in the logo becomes the thread running through the whole site.'
+      es: 'Posada pé na areia en Maragogi, con 28 suites y restaurante propio. En noviembre de 2026 reformé su sitio viejo: una web nueva, en tres idiomas, con reserva directa desde el sitio.',
+      pt: 'Pousada pé na areia em Maragogi, com 28 suítes e restaurante próprio. Em novembro de 2026 reformulei o site antigo: um site novo, em três idiomas, com reserva direta pelo site.',
+      en: 'A beachfront inn in Maragogi with 28 suites and its own restaurant. In November 2026 I rebuilt their old site: a new three-language website with direct booking from the site.'
     },
     did: {
-      es: ['Identidad ampliada a partir del logo', 'Intro animada con la línea del logo', 'Formulario de consultas y presupuestos'],
-      pt: ['Identidade ampliada a partir do logo', 'Intro animada com a linha do logo', 'Formulário de contato e orçamentos'],
-      en: ['Identity expanded from the logo', 'Animated intro with the logo line', 'Enquiry and quote form']
+      es: ['Reforma completa del sitio viejo', 'Sitio en portugués, español e inglés', 'Reserva directa con 10% OFF y chat de preguntas rápidas'],
+      pt: ['Reformulação completa do site antigo', 'Site em português, espanhol e inglês', 'Reserva direta com 10% OFF e chat de perguntas rápidas'],
+      en: ['Full rebuild of the old site', 'Site in Portuguese, Spanish and English', 'Direct booking with 10% OFF and a quick-questions chat']
     }
   },
   {

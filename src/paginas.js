@@ -6,7 +6,7 @@ module.exports = ({ P, L, esc, attr, WA, exists, caseUrl, crumbs, breadcrumbLd, 
   const proof = ids => `<ul class="svc__proof">${ids.map(byId).filter(Boolean).map(p => {
     const media = p.poster && exists(p.poster)
       ? `<img src="/${p.poster}" alt="Web de ${attr(p.name)} en celular" loading="lazy" width="720" height="900">`
-      : `<div class="brand${p.round ? ' is-round' : ''}" style="--brand:${p.brand}" data-ink="${p.ink}">${p.logo ? `<img src="/${p.logo}" alt="" loading="lazy">` : `<span>${esc(p.name)}</span>`}</div>`;
+      : `<div class="brand${p.round ? ' is-round' : ''}" style="--brand:${p.brand}" data-ink="${p.ink}">${p.logo ? `<img src="/${p.logo}" alt="Logo de ${attr(p.name)}" loading="lazy">` : `<span>${esc(p.name)}</span>`}</div>`;
     return `<li class="reveal"><a href="${caseUrl(p)}"><figure style="margin:0">${media}<figcaption>${esc(p.name)}<small>${esc(L(p.kind))} · ${esc(L(p.place))}</small></figcaption></figure></a></li>`;
   }).join('')}</ul>`;
   const faqHTML = qs => `<ul class="faq">${qs.map(([q, a]) => `<li><details><summary>${esc(q)}</summary><p>${a}</p></details></li>`).join('')}</ul>`;
@@ -26,8 +26,8 @@ module.exports = ({ P, L, esc, attr, WA, exists, caseUrl, crumbs, breadcrumbLd, 
   const restaurantes = {
     slug: 'diseno-web-restaurantes',
     url: '/diseno-web-restaurantes',
-    title: 'Diseño web para restaurantes: carta, reservas y pedidos | Alejo Martín Fernández',
-    desc: 'Páginas web a medida para restaurantes y casas de comida en Argentina y Brasil. Carta editable, reservas online y pedidos con Mercado Pago en una web con tu identidad. Pago inicial desde USD 390.',
+    title: 'Diseño web para restaurantes: carta, reservas y pedidos a medida',
+    desc: 'Páginas web a medida para restaurantes de Argentina y Brasil: carta editable, reservas online y pedidos con Mercado Pago, con tu identidad. Desde USD 390.',
     image: 'video/maravela.jpg',
     body: `
   <div class="pg">

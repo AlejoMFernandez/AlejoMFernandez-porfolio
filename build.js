@@ -52,6 +52,11 @@ const restStatus = p => p.status.filter(s => s !== 'proposal').map(s => t('st.' 
 const caseUrl = p => `/proyectos/${p.id}`;
 const abs = u => (u.startsWith('http') ? u : SITE + (u.startsWith('/') ? u : '/' + u));
 const exists = rel => fs.existsSync(path.join(ROOT, rel));
+/* minúscula inicial salvo siglas (PWA, OCL…) */
+const lower1 = s => (/^\p{Lu}\p{Ll}/u.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
+const logoAlt = p => `Logo de ${p.name}, ${lower1(L(p.kind))}`;
+const TITLE_MAX = 65, DESC_MIN = 110, DESC_MAX = 160;
+const seoWarn = [];
 const trunc = (s, n = 155) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 const write = (rel, html) => { const f = path.join(ROOT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); console.log('  ✓', rel); };
 
@@ -67,14 +72,14 @@ function tileHTML(p) {
       <span class="tile__top"><span class="tile__kind">${p.group === 'featured' ? t('tile.featured') : esc(L(p.kind))}</span><span class="tile__status${isDemo(p) ? ' is-demo' : ''}">${isDemo(p) ? `<span class="demo-badge">${t('st.proposal')}</span>` + (restStatus(p) ? ` <span class="tile__substatus">${restStatus(p)}</span>` : '') : statusText(p)}</span></span>
       <span class="tile__logos${p.round ? ' is-round' : ''}" aria-hidden="true">
         <img class="tile__logo tile__logo--mono" src="${mono}" alt="" loading="lazy">
-        <img class="tile__logo tile__logo--color" src="${p.logo}" alt="" loading="lazy">
+        <img class="tile__logo tile__logo--color" src="${p.logo}" alt="${attr(logoAlt(p))}" loading="lazy">
       </span>
       <span class="tile__name">${esc(p.name)}</span>
       <span class="tile__cta"><span>${t('tile.view')}</span>${arrow}</span>
     </a>`;
 }
 function rowHTML(p) {
-  const logo = p.logo ? `<img src="${p.logo}" alt="" loading="lazy">` : `<span class="row__textlogo">${esc(p.name)}</span>`;
+  const logo = p.logo ? `<img src="${p.logo}" alt="${attr(logoAlt(p))}" loading="lazy">` : `<span class="row__textlogo">${esc(p.name)}</span>`;
   return `<li class="reveal"><a class="row" href="${caseUrl(p)}" data-id="${p.id}">
       <span class="row__logo" aria-hidden="true">${logo}</span>
       <span class="row__name">${esc(p.name)}${p.highlight ? `<em>${t('row.highlight')}</em>` : ''}${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${t('panel.wipRow')}</span>` : ''}</span>
@@ -85,7 +90,7 @@ function rowHTML(p) {
 }
 function ribbonHTML() {
   const items = RIBBON.map(id => P.find(p => p.id === id)).filter(p => p && p.logo);
-  const one = (p, dup) => `<a class="ribbon__item" href="${caseUrl(p)}" data-id="${p.id}" ${dup ? 'aria-hidden="true" tabindex="-1"' : `aria-label="${attr(p.name)}"`}><img src="${p.ribbon || p.mono || p.logo}" alt="" loading="lazy"></a>`;
+  const one = (p, dup) => `<a class="ribbon__item" href="${caseUrl(p)}" data-id="${p.id}" ${dup ? 'aria-hidden="true" tabindex="-1"' : `aria-label="${attr(p.name)}"`}><img src="${p.ribbon || p.mono || p.logo}" alt="${dup ? '' : attr(logoAlt(p))}" loading="lazy"></a>`;
   return items.map(p => one(p)).join('') + items.map(p => one(p, true)).join('');
 }
 function fillInner(html, openTagRe, inner) {
@@ -125,6 +130,10 @@ function buildHome() {
 
 /* ---------- 2. Cascarón de subpágina ---------- */
 function shell({ title, desc, url, image, body, jsonld, bodyClass = '', lang = 'es' }) {
+  if (url !== '/404') {
+    if (title.length > TITLE_MAX) seoWarn.push(`title de ${title.length} caracteres (máx. ${TITLE_MAX}): ${url}`);
+    if (desc.length < DESC_MIN || desc.length > DESC_MAX) seoWarn.push(`description de ${desc.length} caracteres (ideal ${DESC_MIN}-${DESC_MAX}): ${url}`);
+  }
   const img = image ? abs(image) : abs('img/og.jpg') + '?v=2';
   const imgMeta = image ? '' : `\n  <meta property="og:image:type" content="image/jpeg">\n  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="630">`;
   return `<!doctype html>
@@ -148,8 +157,10 @@ function shell({ title, desc, url, image, body, jsonld, bodyClass = '', lang = '
   <meta name="twitter:title" content="${attr(title)}">
   <meta name="twitter:description" content="${attr(desc)}">
   <meta name="twitter:image" content="${img}">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" href="/img/favicon.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
@@ -177,6 +188,8 @@ ${body}
     <p class="ftr__credit">Sitio desarrollado por <a href="https://alejomfernandez.com.ar">Alejo Martín Fernández</a></p>
   </footer>
   <script src="/js/pagina.js?v=1" defer></script>
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
 `;
@@ -186,10 +199,28 @@ const breadcrumbLd = items => ({ '@type': 'BreadcrumbList', itemListElement: ite
 const PERSON = { '@id': SITE + '/#alejo' };
 
 /* ---------- 3. Página de cada proyecto ---------- */
+/* Title de cada caso: máx. 65 caracteres. Se puede forzar con `seoTitle` en data.js. */
+function fitTitle(base, suffixes) {
+  for (const s of suffixes) if ((base + s).length <= TITLE_MAX) return base + s;
+  return base;
+}
 function caseTitle(p) {
-  const kind = L(p.kind);
-  if (p.group === 'lab' || p.group === 'featured') return `${p.name}: ${kind.toLowerCase()} | Proyecto de Alejo Martín Fernández`;
-  return `Web para ${p.name} (${kind.toLowerCase()}) | Alejo Martín Fernández`;
+  if (p.seoTitle) return p.seoTitle;
+  const kind = lower1(L(p.kind));
+  const own = p.group === 'lab' || p.group === 'featured';
+  const base = own ? `${p.name}: ${kind}` : `Web para ${p.name} (${kind})`;
+  return fitTitle(base, [' | Alejo Martín Fernández', ' | Alejo Fernández']);
+}
+/* Description de cada caso: si el texto es corto, lo completa con rubro, lugar y lo que hice (datos de data.js). */
+function caseDesc(p, desc) {
+  if (p.seoDesc) return p.seoDesc;
+  if (desc.length >= DESC_MIN) return trunc(desc);
+  let out = desc;
+  const add = s => { if ((out + ' ' + s).length <= 155) { out += ' ' + s; return true; } return false; };
+  add(`${L(p.kind)} · ${L(p.place)}.`);
+  const did = (L(p.did) || []).map(lower1);
+  for (let n = did.length; n > 0; n--) if (add(`Qué hice: ${did.slice(0, n).join(', ')}.`)) break;
+  return out;
 }
 function brandBlock(p, cls) {
   const inner = p.logo ? `<img src="/${p.logo}" alt="Logo de ${attr(p.name)}" loading="lazy">` : `<span class="${cls}__textlogo">${esc(p.name)}</span>`;
@@ -205,7 +236,7 @@ function buildCase(p, i) {
   const hasVideo = !!(p.video && exists(p.video));
   const heroRight = hasVideo
     ? `<div class="caso__phonewrap">
-        ${p.logo ? `<img class="caso__logo" src="/${p.logo}" alt="" aria-hidden="true">` : ''}
+        ${p.logo ? `<img class="caso__logo" src="/${p.logo}" alt="Logo de ${attr(p.name)}" aria-hidden="true">` : ''}
         <div class="phone" style="--brand:${p.brand}"><div class="phone__screen"><video src="/${p.video}" ${p.poster ? `poster="/${p.poster}"` : ''} muted loop playsinline autoplay preload="metadata" aria-label="Recorrido por la web de ${attr(p.name)} en celular"></video></div></div>
         <button type="button" class="phone__sound" aria-label="Activar sonido"></button>
       </div>`
@@ -270,14 +301,14 @@ function buildCase(p, i) {
       breadcrumbLd([['Inicio', '/'], ['Proyectos', '/proyectos'], [p.name, url]])
     ]
   };
-  write(`proyectos/${p.id}/index.html`, shell({ title: caseTitle(p), desc: trunc(desc), url, image, body, jsonld, bodyClass: 'pg-caso' }));
+  write(`proyectos/${p.id}/index.html`, shell({ title: caseTitle(p), desc: caseDesc(p, desc), url, image, body, jsonld, bodyClass: 'pg-caso' }));
   return url;
 }
 
 /* ---------- 4. Listado /proyectos ---------- */
 function cardHTML(p) {
   return `<li class="reveal"><a class="card" href="${caseUrl(p)}">
-    <div class="card__brand${p.round ? ' is-round' : ''}" style="--brand:${p.brand}" data-ink="${p.ink}">${p.logo ? `<img src="/${p.logo}" alt="" loading="lazy">` : `<span>${esc(p.name)}</span>`}</div>
+    <div class="card__brand${p.round ? ' is-round' : ''}" style="--brand:${p.brand}" data-ink="${p.ink}">${p.logo ? `<img src="/${p.logo}" alt="${attr(logoAlt(p))}" loading="lazy">` : `<span>${esc(p.name)}</span>`}</div>
     <div class="card__body"><span class="card__kind">${esc(L(p.kind))}</span><span class="card__name">${esc(p.name)}</span>${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${t('panel.wipRow')}</span>` : ''}<span class="card__status">${statusText(p)} · ${esc(L(p.place))}</span></div>
   </a></li>`;
 }
@@ -305,7 +336,7 @@ function buildIndex() {
     { '@type': 'CollectionPage', name: 'Proyectos web de Alejo Martín Fernández', url: abs('/proyectos'), author: PERSON, inLanguage: 'es',
       hasPart: P.map(p => ({ '@type': 'CreativeWork', name: p.name, url: abs(caseUrl(p)) })) },
     breadcrumbLd([['Inicio', '/'], ['Proyectos', '/proyectos']]) ] };
-  write('proyectos/index.html', shell({ title: `Proyectos: ${P.length} webs para restaurantes, cafés, hoteles y marcas | Alejo Martín Fernández`, desc: 'Portfolio de sitios web a medida: clientes reales en Argentina, demos para negocios de Buenos Aires, Salvador y Maceió, y proyectos propios. Mirá cómo se ven en el celular.', url: '/proyectos', body, jsonld }));
+  write('proyectos/index.html', shell({ title: `Portfolio: ${P.length} webs a medida para restaurantes, cafés y marcas`, desc: 'Sitios web a medida, cada uno con su identidad: clientes reales en Argentina, demos para negocios de Buenos Aires, Salvador y Maceió, y proyectos propios.', url: '/proyectos', body, jsonld }));
 }
 
 /* ---------- 5. Páginas de servicio (src/paginas.js) ---------- */
@@ -338,6 +369,28 @@ function buildSitemap(urls) {
   write('sitemap.xml', xml);
 }
 
+/* ---------- 8. llms.txt (resumen en texto plano para asistentes de IA) ---------- */
+function buildLlms(svcUrls) {
+  const line = p => `- [${p.name}](${abs(caseUrl(p))}): ${L(p.kind)}, ${L(p.place)}. ${L(p.desc)}${p.url ? ` Web: ${p.url}` : ''}`;
+  const sec = (h, note, list) => (list.length ? `## ${h}\n\n${note}\n\n${list.map(line).join('\n')}\n\n` : '');
+  const txt = `# Alejo Martín Fernández · Diseño y desarrollo web a medida
+
+> Desarrollador web freelance de Buenos Aires, Argentina. Diseño y programo sitios web a medida para restaurantes, cafés, hoteles, posadas y marcas con identidad de Argentina y Brasil. Cada web nace de la marca, no de una plantilla: diseño único, pensado primero para el celular, con reservas online, pedidos con Mercado Pago y carta editable cuando el negocio lo necesita.
+
+- Atiendo en español, portugués e inglés, por escrito o por WhatsApp.
+- Precios públicos: pago inicial desde USD 390 (Identidad), USD 690 (Funcional: reservas o pedidos con Mercado Pago) o USD 990 (Completa: reservas, pedidos, carta editable y panel propio), más un abono mensual que cubre hosting, base de datos y mantenimiento. Sin comisiones por pedido.
+- Contacto: WhatsApp ${WA} · fernandezmalejo@gmail.com · Instagram y TikTok @alejomf.dev
+
+## Páginas principales
+
+- [Inicio](${SITE}/): presentación, proyectos, planes y precios, contacto.
+- [Proyectos](${SITE}/proyectos): los ${P.length} proyectos, uno por página.
+${svcUrls.map(u => `- [${u === '/diseno-web-restaurantes' ? 'Diseño web para restaurantes' : u.slice(1)}](${SITE}${u}): servicio, ejemplos, precios y preguntas frecuentes.`).join('\n')}
+
+${sec('Clientes', 'Sitios hechos por encargo para negocios reales.', P.filter(p => p.group === 'client'))}${sec('Demos web', 'Propuestas que diseñé por iniciativa propia para negocios reales, para mostrarles cómo podría verse su sitio. No son clientes.', P.filter(p => p.group === 'new'))}${sec('Proyectos propios', 'Apps, juegos y experimentos propios.', P.filter(p => p.group === 'featured' || p.group === 'lab'))}`;
+  write('llms.txt', txt.trimEnd() + '\n');
+}
+
 /* ---------- go ---------- */
 console.log('build:');
 buildHome();
@@ -346,4 +399,6 @@ const caseUrls = P.map((p, i) => buildCase(p, i));
 const svcUrls = buildServicePages();
 build404();
 buildSitemap([['/', '1.0'], ...svcUrls.map(u => [u, '0.9']), ['/proyectos', '0.8'], ...caseUrls.map(u => [u, '0.6'])]);
+buildLlms(svcUrls);
+if (seoWarn.length) console.log('\nRevisar SEO:\n' + seoWarn.map(w => '  ! ' + w).join('\n'));
 console.log('listo.');
