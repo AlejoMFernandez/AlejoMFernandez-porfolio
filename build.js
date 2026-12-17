@@ -111,7 +111,7 @@ function fillInner(html, openTagRe, inner) {
 }
 function buildHome() {
   let html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  const wall = P.filter(p => p.group === 'featured' || p.group === 'new');
+  const wall = P.filter(p => p.group === 'featured' || (p.group === 'new' && p.home));
   const clients = P.filter(p => p.group === 'client');
   const lab = P.filter(p => p.group === 'lab');
   html = fillInner(html, /<div class="wall" id="wall">/, wall.map(tileHTML).join('\n'));
@@ -316,10 +316,12 @@ function cardHTML(p) {
   </a></li>`;
 }
 function buildIndex() {
+  const demos = P.filter(p => p.group === 'new');
   const groups = [
-    ['Demos y proyectos propios', 'Webs que diseñé por iniciativa propia para negocios reales, para mostrarles cómo podría verse su sitio, más mis proyectos destacados.', P.filter(p => p.group === 'featured' || p.group === 'new')],
+    ['Webs para alojamientos', 'Hoteles boutique, posadas, cabañas y domos. Demos que diseñé por iniciativa propia para alojamientos reales, para mostrarles cómo podrían recibir reservas directas desde su propia web.', demos.filter(p => p.sector === 'stay')],
+    ['Webs para restaurantes, cafés y pastelerías', 'Bodegones, pizzerías, vermuterías, cafés de especialidad y pastelerías. Demos que diseñé por iniciativa propia para negocios reales, con carta, reservas, pedidos y encargos.', demos.filter(p => p.sector !== 'stay')],
     ['Clientes', 'Sitios en producción para negocios reales.', P.filter(p => p.group === 'client')],
-    ['Laboratorio', 'Proyectos propios para probar ideas: animación, juegos y apps.', P.filter(p => p.group === 'lab')]
+    ['Proyectos propios', 'Apps, juegos y experimentos propios para probar ideas.', P.filter(p => p.group === 'featured' || p.group === 'lab')]
   ];
   const body = `
   <div class="pg">
