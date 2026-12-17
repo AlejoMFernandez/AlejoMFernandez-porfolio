@@ -12,6 +12,16 @@
 - [Proyectos](https://alejomfernandez.com.ar/proyectos): los 23 proyectos, uno por página.
 - [Diseño web para restaurantes](https://alejomfernandez.com.ar/diseno-web-restaurantes): servicio, ejemplos, precios y preguntas frecuentes.
 
+## Preguntas frecuentes
+
+- ¿Qué es el panel ABM? ABM quiere decir alta, baja y modificación. Es un panel con tu usuario y contraseña donde agregás, editás y borrás productos, precios, fotos y descripciones vos mismo, sin tocar código. Viene en el plan Completa.
+- ¿Puedo manejar los productos sin depender de vos? Sí. Con la carta editable cambiás precios, platos, fotos y descripciones cuando quieras. Te cargo hasta 40 productos para arrancar y el resto lo manejás vos.
+- ¿Qué incluye el SEO? Títulos y descripciones pensados para cada página, URLs limpias, sitemap, datos estructurados para que Google entienda qué es tu negocio, y el alta en Google Search Console con el sitemap enviado.
+- ¿El dominio y el hosting están incluidos? El dominio se registra a tu nombre y lo pagás vos; yo lo configuro. El hosting y la base de datos quedan andando con el abono mensual, que también cubre el mantenimiento.
+- ¿La web y el código quedan a mi nombre? Sí. El dominio es tuyo, tenés tus accesos de administrador y el código también es tuyo: si lo pedís, te paso el repositorio o una copia.
+- ¿Qué pasa después de la entrega? Antes de entregar hay una semana de prueba para revisar todo. Después, el abono mantiene la web andando. Los cambios grandes o las funciones nuevas se cotizan aparte, solo si los necesitás.
+- ¿Cuánto tarda? Una web para tu negocio, de 1 a 3 semanas. Con tienda o pedidos online, de 2 a 4. Una plataforma a medida, 3 semanas o más. Seguís el avance en un link en vivo desde el principio.
+
 ## Clientes
 
 Sitios hechos por encargo para negocios reales.

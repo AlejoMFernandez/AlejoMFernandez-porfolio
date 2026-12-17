@@ -51,7 +51,18 @@
         "jobTitle": "Desarrollador web freelance",
         "description": "Diseño y desarrollo webs a medida para negocios con identidad en Argentina y Brasil.",
         "url": "https://alejomfernandez.com.ar/",
-        "image": "https://alejomfernandez.com.ar/img/avatar-redes.webp",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://alejomfernandez.com.ar/#foto-alejo",
+          "url": "https://alejomfernandez.com.ar/img/alejo-martin-fernandez-desarrollador-web.jpg",
+          "contentUrl": "https://alejomfernandez.com.ar/img/alejo-martin-fernandez-desarrollador-web.jpg",
+          "width": 800,
+          "height": 800,
+          "caption": "Alejo Martín Fernández, desarrollador web freelance en Buenos Aires",
+          "creditText": "Alejo Martín Fernández"
+        },
+        "disambiguatingDescription": "Desarrollador web freelance de Villa del Parque, Buenos Aires, autor del portfolio alejomfernandez.com.ar y de las cuentas @alejomf.dev.",
+        "mainEntityOfPage": "https://alejomfernandez.com.ar/",
         "email": "mailto:fernandezmalejo@gmail.com",
         "telephone": "+54 9 11 2523-7915",
         "address": { "@type": "PostalAddress", "addressLocality": "Villa del Parque, Buenos Aires", "addressRegion": "Ciudad Autónoma de Buenos Aires", "addressCountry": "AR" },
@@ -98,12 +109,75 @@
         "name": "Alejo Martín Fernández · Portfolio",
         "inLanguage": "es-AR",
         "author": { "@id": "https://alejomfernandez.com.ar/#alejo" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://alejomfernandez.com.ar/#preguntas",
+        "inLanguage": "es-AR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es el panel ABM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ABM quiere decir alta, baja y modificación. Es un panel con tu usuario y contraseña donde agregás, editás y borrás productos, precios, fotos y descripciones vos mismo, sin tocar código. Viene en el plan Completa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo manejar los productos sin depender de vos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Con la carta editable cambiás precios, platos, fotos y descripciones cuando quieras. Te cargo hasta 40 productos para arrancar y el resto lo manejás vos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué incluye el SEO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Títulos y descripciones pensados para cada página, URLs limpias, sitemap, datos estructurados para que Google entienda qué es tu negocio, y el alta en Google Search Console con el sitemap enviado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El dominio y el hosting están incluidos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El dominio se registra a tu nombre y lo pagás vos; yo lo configuro. El hosting y la base de datos quedan andando con el abono mensual, que también cubre el mantenimiento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿La web y el código quedan a mi nombre?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. El dominio es tuyo, tenés tus accesos de administrador y el código también es tuyo: si lo pedís, te paso el repositorio o una copia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa después de la entrega?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Antes de entregar hay una semana de prueba para revisar todo. Después, el abono mantiene la web andando. Los cambios grandes o las funciones nuevas se cotizan aparte, solo si los necesitás."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tarda?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una web para tu negocio, de 1 a 3 semanas. Con tienda o pedidos online, de 2 a 4. Una plataforma a medida, 3 semanas o más. Seguís el avance en un link en vivo desde el principio."
+            }
+          }
+        ]
       }
     ]
   }
   </script>
   <link rel="stylesheet" href="css/style.css?v=16">
-  <link rel="stylesheet" href="css/precios.css?v=6">
+  <link rel="stylesheet" href="css/precios.css?v=7">
   <script>
     document.documentElement.classList.add('js');
     (function () { try {
@@ -144,7 +218,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="hero__giant" aria-hidden="true"><span class="hero__giant-in"><span style="--i:0">A</span><span style="--i:1">L</span><span style="--i:2">E</span><span style="--i:3">J</span><span style="--i:4">O</span></span></div>
-      <img class="hero__photo" src="img/alejo.webp" alt="Alejo Martín Fernández" width="900" height="1125" fetchpriority="high">
+      <img class="hero__photo" src="img/alejo.webp" alt="Alejo Martín Fernández, desarrollador web freelance en Buenos Aires" width="900" height="1125" fetchpriority="high">
       <div class="hero__left">
         <h1 id="hero-title" class="hero__title" data-i18n-lines="hero.title">Diseño webs a medida para negocios con identidad.</h1>
         <div class="hero__ctas">
@@ -457,6 +531,18 @@
         <div class="reveal"><b data-i18n="pr.n2">Funciones nuevas a medida</b><p data-i18n="pr.n2d">Cambios grandes o funciones nuevas se cotizan aparte, solo si los necesitás.</p></div>
         <div class="reveal"><b data-i18n="pr.n3">¿Cadena o franquicia?</b><p data-i18n="pr.n3d">Varias sucursales o idiomas: cotización a medida.</p></div>
       </div>
+      <div class="pr-faq reveal" id="preguntas">
+        <div class="pr-faq__head"><h3 class="pr-faq__title" data-i18n="pr.faq">Antes de contratar</h3><p class="pr-faq__lead" data-i18n="pr.faqLead">Lo que conviene preguntar antes de pagar una web, respondido por escrito.</p></div>
+        <ul class="pr-faq__list">
+          <li><details><summary data-i18n="pr.q1">¿Qué es el panel ABM?</summary><p data-i18n="pr.a1">ABM quiere decir alta, baja y modificación. Es un panel con tu usuario y contraseña donde agregás, editás y borrás productos, precios, fotos y descripciones vos mismo, sin tocar código. Viene en el plan Completa.</p></details></li>
+          <li><details><summary data-i18n="pr.q2">¿Puedo manejar los productos sin depender de vos?</summary><p data-i18n="pr.a2">Sí. Con la carta editable cambiás precios, platos, fotos y descripciones cuando quieras. Te cargo hasta 40 productos para arrancar y el resto lo manejás vos.</p></details></li>
+          <li><details><summary data-i18n="pr.q3">¿Qué incluye el SEO?</summary><p data-i18n="pr.a3">Títulos y descripciones pensados para cada página, URLs limpias, sitemap, datos estructurados para que Google entienda qué es tu negocio, y el alta en Google Search Console con el sitemap enviado.</p></details></li>
+          <li><details><summary data-i18n="pr.q4">¿El dominio y el hosting están incluidos?</summary><p data-i18n="pr.a4">El dominio se registra a tu nombre y lo pagás vos; yo lo configuro. El hosting y la base de datos quedan andando con el abono mensual, que también cubre el mantenimiento.</p></details></li>
+          <li><details><summary data-i18n="pr.q5">¿La web y el código quedan a mi nombre?</summary><p data-i18n="pr.a5">Sí. El dominio es tuyo, tenés tus accesos de administrador y el código también es tuyo: si lo pedís, te paso el repositorio o una copia.</p></details></li>
+          <li><details><summary data-i18n="pr.q6">¿Qué pasa después de la entrega?</summary><p data-i18n="pr.a6">Antes de entregar hay una semana de prueba para revisar todo. Después, el abono mantiene la web andando. Los cambios grandes o las funciones nuevas se cotizan aparte, solo si los necesitás.</p></details></li>
+          <li><details><summary data-i18n="pr.q7">¿Cuánto tarda?</summary><p data-i18n="pr.a7">Una web para tu negocio, de 1 a 3 semanas. Con tienda o pedidos online, de 2 a 4. Una plataforma a medida, 3 semanas o más. Seguís el avance en un link en vivo desde el principio.</p></details></li>
+        </ul>
+      </div>
       <p class="prices__foot" data-i18n="pr.foot">Precios del pago inicial en USD, octubre 2026. Costos de referencia: precios publicados por plataformas conocidas.</p>
     </section>
     </div>
@@ -464,7 +550,7 @@
     <!-- SOBRE MI -->
     <section class="sec about2" id="sobre-mi" aria-labelledby="about-title">
       <div class="about2__photo reveal">
-        <div class="about2__frame"><img src="img/avatar-redes.webp" alt="Alejo Martín Fernández" width="400" height="400" loading="lazy"></div>
+        <div class="about2__frame"><img src="img/avatar-redes.webp" alt="Foto de Alejo Martín Fernández, diseñador y desarrollador web" width="400" height="400" loading="lazy"></div>
         <span class="about2__tag about2__tag--1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v8M12 5v8M16 5v8"/></svg><span data-i18n="ab.piano">Toco el piano</span></span>
         <span class="about2__tag about2__tag--2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/></svg><span data-i18n="ab.racing">Hincha de Racing</span></span>
         <span class="about2__tag about2__tag--3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Villa del Parque · BA</span>
@@ -603,7 +689,7 @@
   <button type="button" class="panel__fold" id="panel-fold" aria-controls="panel-media" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 
   <script src="js/data.js?v=17"></script>
-  <script src="js/precios.js?v=6"></script>
+  <script src="js/precios.js?v=7"></script>
   <script src="js/main.js?v=17"></script>
   <script src="js/chat.js?v=14"></script>
   <script src="js/intro.js?v=14"></script>

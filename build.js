@@ -135,7 +135,9 @@ function shell({ title, desc, url, image, body, jsonld, bodyClass = '', lang = '
     if (desc.length < DESC_MIN || desc.length > DESC_MAX) seoWarn.push(`description de ${desc.length} caracteres (ideal ${DESC_MIN}-${DESC_MAX}): ${url}`);
   }
   const img = image ? abs(image) : abs('img/og.jpg') + '?v=2';
-  const imgMeta = image ? '' : `\n  <meta property="og:image:type" content="image/jpeg">\n  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="630">`;
+  const card = !image || /^img\/og(\/|\.jpg)/.test(image);
+  const imgMeta = card ? `\n  <meta property="og:image:type" content="image/jpeg">\n  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="630">` : '';
+  const imgAlt = `\n  <meta property="og:image:alt" content="${attr(title)}">`;
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -152,7 +154,7 @@ function shell({ title, desc, url, image, body, jsonld, bodyClass = '', lang = '
   <meta property="og:url" content="${abs(url)}">
   <meta property="og:title" content="${attr(title)}">
   <meta property="og:description" content="${attr(desc)}">
-  <meta property="og:image" content="${img}">${imgMeta}
+  <meta property="og:image" content="${img}">${imgMeta}${imgAlt}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${attr(title)}">
   <meta name="twitter:description" content="${attr(desc)}">
@@ -196,7 +198,7 @@ ${body}
 }
 const crumbs = items => `<ol class="crumbs">${items.map(([n, u]) => (u ? `<li><a href="${u}">${esc(n)}</a></li>` : `<li>${esc(n)}</li>`)).join('')}</ol>`;
 const breadcrumbLd = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, ...(u ? { item: abs(u) } : {}) })) });
-const PERSON = { '@id': SITE + '/#alejo' };
+const PERSON = { '@type': 'Person', '@id': SITE + '/#alejo', name: 'Alejo Martín Fernández', url: SITE + '/', jobTitle: 'Desarrollador web freelance', image: SITE + '/img/alejo-martin-fernandez-desarrollador-web.jpg' };
 
 /* ---------- 3. Página de cada proyecto ---------- */
 /* Title de cada caso: máx. 65 caracteres. Se puede forzar con `seoTitle` en data.js. */
@@ -230,7 +232,8 @@ function buildCase(p, i) {
   const prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
   const url = caseUrl(p);
   const desc = L(p.desc) || `${p.name}: ${L(p.kind)}. ${L(p.place)}.`;
-  const image = p.poster && exists(p.poster) ? p.poster : 'img/og.jpg';
+  /* imagen para compartir: tarjeta 1200x630 propia del proyecto (img/og/<id>.jpg, se genera con 'Claude outputs/og-proyectos.py'); si no está, el poster o la general */
+  const image = exists(`img/og/${p.id}.jpg`) ? `img/og/${p.id}.jpg` : p.poster && exists(p.poster) ? p.poster : 'img/og.jpg';
   const eyebrow = [isDemo(p) ? 'Demo web' : statusText(p), L(p.place), p.year].filter(Boolean).join(' · ');
   const waText = encodeURIComponent(`Hola Alejo! Vi el proyecto de ${p.name} en tu portfolio y quiero algo así para mi negocio. ¿Podemos hablar?`);
   const hasVideo = !!(p.video && exists(p.video));
@@ -386,6 +389,10 @@ function buildLlms(svcUrls) {
 - [Inicio](${SITE}/): presentación, proyectos, planes y precios, contacto.
 - [Proyectos](${SITE}/proyectos): los ${P.length} proyectos, uno por página.
 ${svcUrls.map(u => `- [${u === '/diseno-web-restaurantes' ? 'Diseño web para restaurantes' : u.slice(1)}](${SITE}${u}): servicio, ejemplos, precios y preguntas frecuentes.`).join('\n')}
+
+## Preguntas frecuentes
+
+${[1, 2, 3, 4, 5, 6, 7].map(i => `- ${t('pr.q' + i)} ${t('pr.a' + i)}`).join('\n')}
 
 ${sec('Clientes', 'Sitios hechos por encargo para negocios reales.', P.filter(p => p.group === 'client'))}${sec('Demos web', 'Propuestas que diseñé por iniciativa propia para negocios reales, para mostrarles cómo podría verse su sitio. No son clientes.', P.filter(p => p.group === 'new'))}${sec('Proyectos propios', 'Apps, juegos y experimentos propios.', P.filter(p => p.group === 'featured' || p.group === 'lab'))}`;
   write('llms.txt', txt.trimEnd() + '\n');

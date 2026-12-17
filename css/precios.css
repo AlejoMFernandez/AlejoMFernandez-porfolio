@@ -320,3 +320,17 @@
 .pv__go--alt { background: #9a3412; }
 .pv__exp small { display: flex; gap: 4px; align-items: flex-start; line-height: 1.3; }
 .pv__exp small svg { width: 12px; height: 12px; flex: none; fill: none; stroke: #166534; stroke-width: 2.4; }
+
+/* ---------- preguntas antes de contratar ---------- */
+.pr-faq { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: 20px 48px; margin-top: 56px; }
+.pr-faq__title { margin: 0 0 8px; font-size: clamp(22px, 2.2vw, 30px); font-weight: 600; letter-spacing: -.02em; line-height: 1.1; }
+.pr-faq__lead { margin: 0; color: var(--muted); font-size: 15px; max-width: 34ch; }
+.pr-faq__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(157, 182, 255, .14); }
+.pr-faq__list details { border-bottom: 1px solid rgba(157, 182, 255, .14); }
+.pr-faq__list summary { cursor: pointer; padding: 16px 0; font-weight: 500; font-size: 16.5px; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.pr-faq__list summary::-webkit-details-marker { display: none; }
+.pr-faq__list summary::after { content: "+"; font-family: var(--mono); color: #9db6ff; flex: none; }
+.pr-faq__list details[open] summary::after { content: "–"; }
+.pr-faq__list summary:focus-visible { outline: 2px solid #9db6ff; outline-offset: 4px; border-radius: 4px; }
+.pr-faq__list p { margin: 0 0 18px; color: #b4b4bc; font-size: 15px; line-height: 1.55; max-width: 62ch; }
+@media (max-width: 860px) { .pr-faq { grid-template-columns: 1fr; margin-top: 40px; } }

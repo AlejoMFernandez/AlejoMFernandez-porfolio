@@ -2,6 +2,23 @@
    Se carga después de data.js y antes de main.js, así main.js traduce los data-i18n. */
 (() => {
   Object.assign(window.I18N.es, {
+    /* preguntas antes de contratar (sección de precios) */
+    "pr.faq": "Antes de contratar",
+    "pr.faqLead": "Lo que conviene preguntar antes de pagar una web, respondido por escrito.",
+    "pr.q1": "¿Qué es el panel ABM?",
+    "pr.a1": "ABM quiere decir alta, baja y modificación. Es un panel con tu usuario y contraseña donde agregás, editás y borrás productos, precios, fotos y descripciones vos mismo, sin tocar código. Viene en el plan Completa.",
+    "pr.q2": "¿Puedo manejar los productos sin depender de vos?",
+    "pr.a2": "Sí. Con la carta editable cambiás precios, platos, fotos y descripciones cuando quieras. Te cargo hasta 40 productos para arrancar y el resto lo manejás vos.",
+    "pr.q3": "¿Qué incluye el SEO?",
+    "pr.a3": "Títulos y descripciones pensados para cada página, URLs limpias, sitemap, datos estructurados para que Google entienda qué es tu negocio, y el alta en Google Search Console con el sitemap enviado.",
+    "pr.q4": "¿El dominio y el hosting están incluidos?",
+    "pr.a4": "El dominio se registra a tu nombre y lo pagás vos; yo lo configuro. El hosting y la base de datos quedan andando con el abono mensual, que también cubre el mantenimiento.",
+    "pr.q5": "¿La web y el código quedan a mi nombre?",
+    "pr.a5": "Sí. El dominio es tuyo, tenés tus accesos de administrador y el código también es tuyo: si lo pedís, te paso el repositorio o una copia.",
+    "pr.q6": "¿Qué pasa después de la entrega?",
+    "pr.a6": "Antes de entregar hay una semana de prueba para revisar todo. Después, el abono mantiene la web andando. Los cambios grandes o las funciones nuevas se cotizan aparte, solo si los necesitás.",
+    "pr.q7": "¿Cuánto tarda?",
+    "pr.a7": "Una web para tu negocio, de 1 a 3 semanas. Con tienda o pedidos online, de 2 a 4. Una plataforma a medida, 3 semanas o más. Seguís el avance en un link en vivo desde el principio.",
     'lab.open': 'Ver', 'lab.close': 'Ocultar',
     'ab.big': 'Soy Alejo.|Hago webs que se ven como tu marca|y trabajan para tu negocio.',
     'ab.piano': 'Toco el piano', 'ab.racing': 'Hincha de Racing',
@@ -45,6 +62,23 @@
     'pr.foot': 'Precios del pago inicial en USD, octubre 2026. Costos de referencia: precios publicados por plataformas conocidas.'
   });
   Object.assign(window.I18N.pt, {
+    /* preguntas antes de contratar (sección de precios) */
+    "pr.faq": "Antes de contratar",
+    "pr.faqLead": "O que vale a pena perguntar antes de pagar por um site, respondido por escrito.",
+    "pr.q1": "O que é o painel ABM?",
+    "pr.a1": "ABM quer dizer cadastro, exclusão e edição (alta, baja y modificación). É um painel com seu usuário e senha onde você adiciona, edita e apaga produtos, preços, fotos e descrições sozinho, sem mexer em código. Vem no plano Completo.",
+    "pr.q2": "Posso cuidar dos produtos sem depender de você?",
+    "pr.a2": "Sim. Com o cardápio editável você muda preços, pratos, fotos e descrições quando quiser. Eu cadastro até 40 produtos para começar e o resto fica com você.",
+    "pr.q3": "O que inclui o SEO?",
+    "pr.a3": "Títulos e descrições pensados para cada página, URLs limpas, sitemap, dados estruturados para o Google entender o seu negócio, e o cadastro no Google Search Console com o sitemap enviado.",
+    "pr.q4": "O domínio e a hospedagem estão incluídos?",
+    "pr.a4": "O domínio é registrado no seu nome e você paga por ele; eu configuro. A hospedagem e o banco de dados ficam funcionando com a mensalidade, que também cobre a manutenção.",
+    "pr.q5": "O site e o código ficam no meu nome?",
+    "pr.a5": "Sim. O domínio é seu, você tem seus acessos de administrador e o código também é seu: se pedir, eu passo o repositório ou uma cópia.",
+    "pr.q6": "O que acontece depois da entrega?",
+    "pr.a6": "Antes de entregar tem uma semana de teste para revisar tudo. Depois, a mensalidade mantém o site funcionando. Mudanças grandes ou funções novas são orçadas à parte, só se você precisar.",
+    "pr.q7": "Quanto tempo leva?",
+    "pr.a7": "Um site para o seu negócio, de 1 a 3 semanas. Com loja ou pedidos online, de 2 a 4. Uma plataforma sob medida, 3 semanas ou mais. Você acompanha o avanço num link ao vivo desde o começo.",
     'lab.open': 'Ver', 'lab.close': 'Ocultar',
     'ab.big': 'Sou o Alejo.|Faço sites com a cara da sua marca|que trabalham pelo seu negócio.',
     'ab.piano': 'Toco piano', 'ab.racing': 'Torcedor do Racing',
@@ -87,6 +121,23 @@
     'pr.foot': 'Preços do pagamento inicial em reais, outubro de 2026.'
   });
   Object.assign(window.I18N.en, {
+    /* preguntas antes de contratar (sección de precios) */
+    "pr.faq": "Before you hire",
+    "pr.faqLead": "What's worth asking before paying for a website, answered in writing.",
+    "pr.q1": "What is the ABM panel?",
+    "pr.a1": "ABM stands for add, remove and edit (alta, baja y modificación). It's a panel with your own login where you add, edit and delete products, prices, photos and descriptions yourself, without touching code. It comes with the Complete plan.",
+    "pr.q2": "Can I manage my products without depending on you?",
+    "pr.a2": "Yes. With the editable menu you change prices, dishes, photos and descriptions whenever you want. I load up to 40 products to get you started and you handle the rest.",
+    "pr.q3": "What does the SEO include?",
+    "pr.a3": "Titles and descriptions written for each page, clean URLs, a sitemap, structured data so Google understands your business, and setup in Google Search Console with the sitemap submitted.",
+    "pr.q4": "Are the domain and hosting included?",
+    "pr.a4": "The domain is registered in your name and you pay for it; I set it up. Hosting and the database keep running with the monthly fee, which also covers maintenance.",
+    "pr.q5": "Are the site and the code mine?",
+    "pr.a5": "Yes. The domain is yours, you get your own admin access and the code is yours too: if you ask, I hand over the repository or a copy.",
+    "pr.q6": "What happens after delivery?",
+    "pr.a6": "Before delivery there's a one-week test period to review everything. After that, the monthly fee keeps the site running. Big changes or new features are quoted separately, only if you need them.",
+    "pr.q7": "How long does it take?",
+    "pr.a7": "A website for your business, 1 to 3 weeks. With an online store or orders, 2 to 4. A custom platform, 3 weeks or more. You follow progress on a live link from day one.",
     'lab.open': 'Show', 'lab.close': 'Hide',
     'ab.big': "I'm Alejo.|I build sites that look like your brand|and work for your business.",
     'ab.piano': 'I play the piano', 'ab.racing': 'Racing Club fan',
