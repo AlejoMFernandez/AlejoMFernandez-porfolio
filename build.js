@@ -318,8 +318,8 @@ function cardHTML(p) {
 function buildIndex() {
   const demos = P.filter(p => p.group === 'new');
   const groups = [
-    ['Webs para alojamientos', 'Hoteles boutique, posadas, cabañas y domos. Demos que diseñé por iniciativa propia para alojamientos reales, para mostrarles cómo podrían recibir reservas directas desde su propia web.', demos.filter(p => p.sector === 'stay')],
-    ['Webs para restaurantes, cafés y pastelerías', 'Bodegones, pizzerías, vermuterías, cafés de especialidad y pastelerías. Demos que diseñé por iniciativa propia para negocios reales, con carta, reservas, pedidos y encargos.', demos.filter(p => p.sector !== 'stay')],
+    ['Webs para alojamientos', 'Hoteles boutique, posadas, cabañas y domos. Demos que diseñé por iniciativa propia para alojamientos reales, para mostrarles cómo podrían recibir reservas directas desde su propia web. <a class="inl" href="/diseno-web-alojamientos">Cómo hago webs para alojamientos</a>.', demos.filter(p => p.sector === 'stay')],
+    ['Webs para restaurantes, cafés y pastelerías', 'Bodegones, pizzerías, vermuterías, cafés de especialidad y pastelerías. Demos que diseñé por iniciativa propia para negocios reales, con carta, reservas, pedidos y encargos. <a class="inl" href="/diseno-web-restaurantes">Cómo hago webs para restaurantes</a>.', demos.filter(p => p.sector !== 'stay')],
     ['Clientes', 'Sitios en producción para negocios reales.', P.filter(p => p.group === 'client')],
     ['Proyectos propios', 'Apps, juegos y experimentos propios para probar ideas.', P.filter(p => p.group === 'featured' || p.group === 'lab')]
   ];
@@ -390,7 +390,7 @@ function buildLlms(svcUrls) {
 
 - [Inicio](${SITE}/): presentación, proyectos, planes y precios, contacto.
 - [Proyectos](${SITE}/proyectos): los ${P.length} proyectos, uno por página.
-${svcUrls.map(u => `- [${u === '/diseno-web-restaurantes' ? 'Diseño web para restaurantes' : u.slice(1)}](${SITE}${u}): servicio, ejemplos, precios y preguntas frecuentes.`).join('\n')}
+${svcUrls.map(u => `- [${({ '/diseno-web-restaurantes': 'Diseño web para restaurantes', '/diseno-web-alojamientos': 'Diseño web para alojamientos (hoteles, posadas y cabañas)', '/criacao-de-sites-para-pousadas': 'Criação de sites para pousadas (em português)' })[u] || u.slice(1)}](${SITE}${u}): servicio, ejemplos, precios y preguntas frecuentes.`).join('\n')}
 
 ## Preguntas frecuentes
 
