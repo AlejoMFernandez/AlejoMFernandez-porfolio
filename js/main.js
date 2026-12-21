@@ -70,7 +70,7 @@
   }
 
   function render() {
-    const wall = P.filter(p => p.group === 'featured' || (p.group === 'new' && p.home));
+    const wall = P.filter(p => p.group === 'featured' || (p.group === 'new' && p.home)).sort((a, b) => (a.group === 'featured' ? 0 : a.home) - (b.group === 'featured' ? 0 : b.home));
     const clients = P.filter(p => p.group === 'client');
     const lab = P.filter(p => p.group === 'lab');
     $('#wall').innerHTML = wall.map(tileHTML).join('');

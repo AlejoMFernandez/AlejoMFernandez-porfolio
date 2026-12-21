@@ -185,7 +185,7 @@ window.PROJECTS = [
     }
   },
   {
-    id: 'lpr', video: 'video/lpr.mp4', poster: 'video/lpr.jpg', name: 'La Panera Rosa', group: 'new', status: ['proposal'], year: 2026,
+    id: 'lpr', home: 1, video: 'video/lpr.mp4', poster: 'video/lpr.jpg', name: 'La Panera Rosa', group: 'new', status: ['proposal'], year: 2026,
     url: 'https://la-panera-rosa.vercel.app/', brand: '#EE8FA4', ink: 'dark', logo: 'img/logos/lpr.webp',
     kind: { es: 'Casual dining non stop', pt: 'Casual dining non stop', en: 'Non-stop casual dining' },
     place: { es: 'Buenos Aires + franquicias', pt: 'Buenos Aires + franquias', en: 'Buenos Aires + franchises' },
@@ -201,7 +201,7 @@ window.PROJECTS = [
     }
   },
   {
-    id: 'weiss', video: 'video/weiss.mp4', poster: 'video/weiss.jpg', name: 'Weiss', group: 'new', status: ['proposal'], year: 2026,
+    id: 'weiss', home: 8, video: 'video/weiss.mp4', poster: 'video/weiss.jpg', name: 'Weiss', group: 'new', status: ['proposal'], year: 2026,
     url: 'https://weiss-burger.vercel.app/', brand: '#F2ECE1', ink: 'dark', logo: 'img/logos/weiss.webp', mono: 'img/logos/weiss-blanco.webp',
     kind: { es: 'Hamburguesas caseras', pt: 'Hambúrgueres caseiros', en: 'Homemade burgers' },
     place: { es: 'Argentina, Uruguay y México', pt: 'Argentina, Uruguai e México', en: 'Argentina, Uruguay and Mexico' },
@@ -250,7 +250,7 @@ window.PROJECTS = [
     }
   },
   {
-    id: 'meat', name: 'Meat & Grill', group: 'new', status: ['proposal'], year: 2026,
+    id: 'meat', home: 10, name: 'Meat & Grill', group: 'new', status: ['proposal'], year: 2026,
     url: 'https://meat-and-grill.vercel.app/', brand: '#F51D16', ink: 'light', logo: 'img/logos/meat.webp', mono: 'img/logos/meat-mono.webp',
     kind: { es: 'Hamburguesas y sánguches', pt: 'Hambúrgueres e sanduíches', en: 'Burgers and sandwiches' },
     place: { es: 'Retiro, CABA', pt: 'Retiro, Buenos Aires', en: 'Retiro, Buenos Aires' },
@@ -266,7 +266,7 @@ window.PROJECTS = [
     }
   },
   {
-    id: 'pepe', name: 'Pepe Di Roma', group: 'new', status: ['proposal'], year: 2026,
+    id: 'pepe', home: 3, name: 'Pepe Di Roma', group: 'new', status: ['proposal'], year: 2026,
     url: 'https://pepediroma.vercel.app/', brand: '#FFF7F4', ink: 'dark', logo: 'img/logos/pepe.svg',
     kind: { es: 'Casa de pastas', pt: 'Casa de massas', en: 'Pasta house' },
     place: { es: 'Buenos Aires', pt: 'Buenos Aires', en: 'Buenos Aires' },
@@ -282,7 +282,7 @@ window.PROJECTS = [
     }
   },
   {
-    id: 'bodegon', name: 'Bodegón Devoto', group: 'new', status: ['proposal'], year: 2026,
+    id: 'bodegon', home: 5, name: 'Bodegón Devoto', group: 'new', status: ['proposal'], year: 2026,
     url: 'https://bodegon-devoto.vercel.app/', brand: '#7A0331', ink: 'light', logo: 'img/logos/bodegon.svg', mono: 'img/logos/bodegon-mono.svg',
     kind: { es: 'Bodegón porteño', pt: 'Bodegão portenho', en: 'Classic Buenos Aires bodegón' },
     place: { es: 'Villa Devoto, Buenos Aires', pt: 'Villa Devoto, Buenos Aires', en: 'Villa Devoto, Buenos Aires' },
@@ -301,7 +301,7 @@ window.PROJECTS = [
   /* CLIENTES */
   /* ---------- Demos de la Central (dic 2026). home: true = va en la home; sector: stay (alojamiento) | food ---------- */
   {
-    id: "rita-specialty-coffee", seoTitle: "Web para RITA® Specialty Coffee (café de especialidad)", name: "RITA® Specialty Coffee", group: 'new', sector: "food", home: true, status: ['proposal'], year: 2026,
+    id: "rita-specialty-coffee", seoTitle: "Web para RITA® Specialty Coffee (café de especialidad)", name: "RITA® Specialty Coffee", group: 'new', sector: "food", status: ['proposal'], year: 2026,
     url: "https://ritaspecialtycoffee.vercel.app/", brand: "#EFE8DC", ink: "dark", logo: "img/logos/rita-specialty-coffee.webp",
     kind: { es: "Café de especialidad · 8 tiendas", pt: "Café especial · 8 lojas", en: "Specialty coffee · 8 shops" },
     place: { es: "Palermo, Núñez, Belgrano y más", pt: "Palermo, Núñez, Belgrano e mais", en: "Palermo, Núñez, Belgrano and more" },
@@ -313,7 +313,7 @@ window.PROJECTS = [
     did: { es: ["Identidad de una cadena de 8 tiendas", "Pedidos para retirar y reservas", "Café en grano para llevar"], pt: ["Identidade de uma rede de 8 lojas", "Pedidos para retirar e reservas", "Café em grão para levar"], en: ["Identity for an 8-shop chain", "Pickup orders and bookings", "Coffee beans to take home"] }
   },
   {
-    id: "kala-hotel-boutique", name: "Kalá Hotel Boutique", group: 'new', sector: "stay", home: true, status: ['proposal'], year: 2026,
+    id: "kala-hotel-boutique", name: "Kalá Hotel Boutique", group: 'new', sector: "stay", status: ['proposal'], year: 2026,
     url: "https://kala-hotel-boutique.vercel.app/", brand: "#FBFAF6", ink: "dark", logo: "img/logos/kala-hotel-boutique.webp",
     kind: { es: "Hotel boutique", pt: "Hotel boutique", en: "Boutique hotel" },
     place: { es: "La Barra, Punta del Este, Uruguay", pt: "La Barra, Punta del Este, Uruguai", en: "La Barra, Punta del Este, Uruguay" },
@@ -325,7 +325,7 @@ window.PROJECTS = [
     did: { es: ["Habitaciones con galería completa", "Elegir noches y reservar directo", "Identidad griega de la casa"], pt: ["Quartos com galeria completa", "Escolher noites e reservar direto", "Identidade grega da casa"], en: ["Rooms with full galleries", "Pick your nights and book direct", "The house’s Greek identity"] }
   },
   {
-    id: "bar-aleman", name: "Bar Alemán", group: 'new', sector: "food", home: true, status: ['proposal'], year: 2026,
+    id: "bar-aleman", name: "Bar Alemán", group: 'new', sector: "food", status: ['proposal'], year: 2026,
     url: "https://bar-aleman.vercel.app/", brand: "#7A1F1F", ink: "light", logo: "img/logos/bar-aleman.webp",
     kind: { es: "Bodegón y cervecería desde 1908", pt: "Bodegão e cervejaria desde 1908", en: "Bodegón and beer hall since 1908" },
     place: { es: "Villa Devoto, Buenos Aires", pt: "Villa Devoto, Buenos Aires", en: "Villa Devoto, Buenos Aires" },
@@ -337,8 +337,8 @@ window.PROJECTS = [
     did: { es: ["Milanesómetro interactivo", "Carta, reservas y pedidos para llevar", "Historia desde 1908"], pt: ["Milanesômetro interativo", "Cardápio, reservas e pedidos para levar", "História desde 1908"], en: ["Interactive milanesa-meter", "Menu, bookings and takeaway", "History since 1908"] }
   },
   {
-    id: "la-perla-domos", name: "La Perla Domos", group: 'new', sector: "stay", home: true, status: ['proposal'], year: 2026,
-    url: "https://la-perla-domos.vercel.app/", brand: "#3C452A", ink: "light", logo: "img/logos/la-perla-domos.webp",
+    id: "la-perla-domos", home: 4, name: "La Perla Domos", group: 'new', sector: "stay", status: ['proposal'], year: 2026,
+    url: "https://la-perla-domos.vercel.app/", brand: "#F6F0E4", ink: "dark", logo: "img/logos/la-perla-domos.webp",
     kind: { es: "Domos, hotel y spa", pt: "Domos, hotel e spa", en: "Domes, hotel and spa" },
     place: { es: "Punta Ballena, Maldonado, Uruguay", pt: "Punta Ballena, Maldonado, Uruguai", en: "Punta Ballena, Maldonado, Uruguay" },
     desc: {
@@ -349,7 +349,7 @@ window.PROJECTS = [
     did: { es: ["Portada geodésica como sus domos", "Domos, casa y eventos", "Reserva directa"], pt: ["Capa geodésica como os domos", "Domos, casa e eventos", "Reserva direta"], en: ["A geodesic cover like the domes", "Domes, house and events", "Direct booking"] }
   },
   {
-    id: "resto-sca", name: "Restó.SCA", group: 'new', sector: "food", home: true, status: ['proposal'], year: 2026,
+    id: "resto-sca", name: "Restó.SCA", group: 'new', sector: "food", status: ['proposal'], year: 2026,
     url: "https://resto-sca.vercel.app/", brand: "#F4F1EA", ink: "dark", logo: "img/logos/resto-sca.webp",
     kind: { es: "Cocina de autor · Guía Michelin", pt: "Cozinha autoral · Guia Michelin", en: "Chef-driven cuisine · Michelin Guide" },
     place: { es: "Recoleta, Buenos Aires", pt: "Recoleta, Buenos Aires", en: "Recoleta, Buenos Aires" },
@@ -361,8 +361,8 @@ window.PROJECTS = [
     did: { es: ["Dirección de arte tipo plano de arquitecto", "Carta y maridajes", "Reservas de mesa"], pt: ["Direção de arte estilo planta de arquiteto", "Cardápio e harmonizações", "Reservas de mesa"], en: ["Blueprint-style art direction", "Menu and pairings", "Table bookings"] }
   },
   {
-    id: "treehouse-ecolodge", name: "TreeHouse EcoLodge", group: 'new', sector: "stay", home: true, status: ['proposal'], year: 2026,
-    url: "https://treehouse-ecolodge.vercel.app/", brand: "#232A1F", ink: "light", logo: "img/logos/treehouse-ecolodge.webp",
+    id: "treehouse-ecolodge", home: 6, name: "TreeHouse EcoLodge", group: 'new', sector: "stay", status: ['proposal'], year: 2026,
+    url: "https://treehouse-ecolodge.vercel.app/", brand: "#EEE8DA", ink: "dark", logo: "img/logos/treehouse-ecolodge.webp",
     kind: { es: "Casas del árbol · solo adultos", pt: "Casas na árvore · só adultos", en: "Treehouses · adults only" },
     place: { es: "La Barra, Maldonado, Uruguay", pt: "La Barra, Maldonado, Uruguai", en: "La Barra, Maldonado, Uruguay" },
     desc: {
@@ -373,7 +373,7 @@ window.PROJECTS = [
     did: { es: ["Portada partida, una por casa", "Fechas de cada casa", "Reserva directa"], pt: ["Capa dividida, uma por casa", "Datas de cada casa", "Reserva direta"], en: ["Split cover, one per house", "Dates for each house", "Direct booking"] }
   },
   {
-    id: "malcriada", name: "Malcriada · Bakery de Barrio", group: 'new', sector: "food", home: true, status: ['proposal'], year: 2026,
+    id: "malcriada", home: 7, name: "Malcriada · Bakery de Barrio", group: 'new', sector: "food", status: ['proposal'], year: 2026,
     url: "https://malcriada.vercel.app/", brand: "#FBF6EA", ink: "dark", logo: "img/logos/malcriada.webp",
     kind: { es: "Bakery de barrio", pt: "Bakery de bairro", en: "Neighborhood bakery" },
     place: { es: "Palermo Hollywood, Buenos Aires", pt: "Palermo Hollywood, Buenos Aires", en: "Palermo Hollywood, Buenos Aires" },
@@ -385,7 +385,7 @@ window.PROJECTS = [
     did: { es: ["Identidad ilustrada de la marca", "Tortas por encargo", "Carta y latas de colección"], pt: ["Identidade ilustrada da marca", "Tortas por encomenda", "Cardápio e latas de coleção"], en: ["Illustrated brand identity", "Made-to-order cakes", "Menu and collectible tins"] }
   },
   {
-    id: "posada-del-faro", name: "Posada del Faro", group: 'new', sector: "stay", home: true, status: ['proposal'], year: 2026,
+    id: "posada-del-faro", home: 2, name: "Posada del Faro", group: 'new', sector: "stay", status: ['proposal'], year: 2026,
     url: "https://posada-del-faro.vercel.app/", brand: "#12243A", ink: "light", logo: "img/logos/posada-del-faro.webp",
     kind: { es: "Posada boutique", pt: "Pousada boutique", en: "Boutique inn" },
     place: { es: "José Ignacio, Maldonado, Uruguay", pt: "José Ignacio, Maldonado, Uruguai", en: "José Ignacio, Maldonado, Uruguay" },
@@ -397,7 +397,7 @@ window.PROJECTS = [
     did: { es: ["Portada con la luz del faro", "Elegir noches y ver el total", "Reserva directa"], pt: ["Capa com a luz do farol", "Escolher noites e ver o total", "Reserva direta"], en: ["Cover with the lighthouse beam", "Pick nights and see the total", "Direct booking"] }
   },
   {
-    id: "mailo", name: "Mailo", group: 'new', sector: "food", home: true, status: ['proposal'], year: 2026,
+    id: "mailo", home: 9, name: "Mailo", group: 'new', sector: "food", status: ['proposal'], year: 2026,
     url: "https://mailo-ba.vercel.app/", brand: "#151515", ink: "light", logo: "img/logos/mailo.webp",
     kind: { es: "Cocina de horno de barro y leña", pt: "Cozinha de forno de barro e lenha", en: "Clay-oven and wood-fire cooking" },
     place: { es: "Nordelta y Villa Devoto", pt: "Nordelta e Villa Devoto", en: "Nordelta and Villa Devoto" },
@@ -409,7 +409,7 @@ window.PROJECTS = [
     did: { es: ["Pantalla partida para elegir sede", "Carta de cada casa", "Reservas y mediodía"], pt: ["Tela dividida para escolher a unidade", "Cardápio de cada casa", "Reservas e almoço"], en: ["Split screen to pick a location", "A menu for each place", "Bookings and lunch"] }
   },
   {
-    id: "granero-milberg", seoTitle: "Web para Granero · Cocina & Grill en Tigre", name: "Granero · Cocina & Grill", group: 'new', sector: "food", home: true, status: ['proposal'], year: 2026,
+    id: "granero-milberg", seoTitle: "Web para Granero · Cocina & Grill en Tigre", name: "Granero · Cocina & Grill", group: 'new', sector: "food", status: ['proposal'], year: 2026,
     url: "https://granero-milberg.vercel.app/", brand: "#121110", ink: "light", logo: "img/logos/granero-milberg.webp",
     kind: { es: "Restaurante de carnes y cocina de autor", pt: "Restaurante de carnes e cozinha autoral", en: "Grill and chef-driven restaurant" },
     place: { es: "Rincón de Milberg, Tigre", pt: "Rincón de Milberg, Tigre", en: "Rincón de Milberg, Tigre" },
