@@ -9,7 +9,7 @@
 ## Páginas principales
 
 - [Inicio](https://alejomfernandez.com.ar/): presentación, proyectos, planes y precios, contacto.
-- [Proyectos](https://alejomfernandez.com.ar/proyectos): los 77 proyectos, uno por página.
+- [Proyectos](https://alejomfernandez.com.ar/proyectos): los 80 proyectos, uno por página.
 - [Diseño web para restaurantes](https://alejomfernandez.com.ar/diseno-web-restaurantes): servicio, ejemplos, precios y preguntas frecuentes.
 - [Diseño web para alojamientos (hoteles, posadas y cabañas)](https://alejomfernandez.com.ar/diseno-web-alojamientos): servicio, ejemplos, precios y preguntas frecuentes.
 - [Criação de sites para pousadas (em português)](https://alejomfernandez.com.ar/criacao-de-sites-para-pousadas): servicio, ejemplos, precios y preguntas frecuentes.
@@ -33,7 +33,10 @@ Sitios hechos por encargo para negocios reales.
 - [Pousada Enero](https://alejomfernandez.com.ar/proyectos/enero): Posada frente al mar, Maragogi, Brasil. Posada pé na areia en Maragogi, con 28 suites y restaurante propio. En noviembre de 2026 reformé su sitio viejo: una web nueva, en tres idiomas, con reserva directa desde el sitio. Web: https://www.eneromaragogi.com.br/
 - [Federico Fernández](https://alejomfernandez.com.ar/proyectos/fede): Portfolio · editor de audio, Buenos Aires. Portfolio para un editor y postproductor de audio que trabajó en producciones para Netflix y Mundoloco CGI. Pensado como una hoja de cues, con modo claro y oscuro. Web: https://federicoafernandez.vercel.app
 - [Refugio del Pintor](https://alejomfernandez.com.ar/proyectos/pintor): Alojamiento, Tilcara, Jujuy. Refugio de pueblo en la Quebrada de Humahuaca. Su primera web: una landing clara para conocer el lugar y consultar. Web: https://elrefugiodelpintor.com/
-- [ArianaDeViaje](https://alejomfernandez.com.ar/proyectos/ariana): Agencia de viajes, Argentina. Web de agencia de viajes con e-commerce integrado. Todavía en desarrollo.
+- [Velez](https://alejomfernandez.com.ar/proyectos/velez): Marca de alimentos, Monte Cristo, Córdoba. Una marca cordobesa de toda la vida, con una web tan alegre como su logo. Rediseño completo del sitio, pensado como vidriera de sus cafés, tés, mate cocido, postres y especias. (En desarrollo: todavía no está online.)
+- [Solubles Monte Cristo](https://alejomfernandez.com.ar/proyectos/solubles-montecristo): Industria láctea, Monte Cristo, Córdoba. Una fábrica de leche en polvo de Córdoba, contada del campo a tu mesa. Landing institucional para sus dos marcas: Lácteos Monte Cristo y Monte Lácteos. (En desarrollo: todavía no está online.)
+- [Cacao Speedy](https://alejomfernandez.com.ar/proyectos/cacao-speedy): Cacao en polvo, Monte Cristo, Córdoba. El cacao en polvo de la misma familia de marcas que Velez y Solubles Monte Cristo. Landing con SEO para sus tres productos, todavía en desarrollo. (En desarrollo: todavía no está online.)
+- [ArianaDeViaje](https://alejomfernandez.com.ar/proyectos/ariana): Agencia de viajes, Argentina. Web de agencia de viajes con e-commerce integrado. Todavía en desarrollo. (En desarrollo: todavía no está online.)
 
 ## Demos web
 

@@ -49,6 +49,10 @@ const socialBtns = p => !p.social ? '' : [
   p.social.tiktok ? `<a class="btn btn--light magnetic" href="${p.social.tiktok}" target="_blank" rel="noopener">${TT_SVG}<span>TikTok</span></a>` : ''
 ].join('');
 const restStatus = p => p.status.filter(s => s !== 'proposal').map(s => t('st.' + s)).join(' · ');
+/* sitios en desarrollo: cartel y texto (con redes, las muestra; si no, el link donde va a estar) */
+const wipLabel = () => t('panel.wip');
+const wipText = p => t(p.social || !p.domain ? 'panel.wipTxt' : 'panel.wipAt');
+const wipLinks = p => (p.social ? socialBtns(p) : p.domain ? `<a class="btn btn--light magnetic" href="https://${p.domain}" target="_blank" rel="noopener"><span>${p.domain}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>` : '');
 const caseUrl = p => `/proyectos/${p.id}`;
 const abs = u => (u.startsWith('http') ? u : SITE + (u.startsWith('/') ? u : '/' + u));
 const exists = rel => fs.existsSync(path.join(ROOT, rel));
@@ -79,10 +83,10 @@ function tileHTML(p) {
     </a>`;
 }
 function rowHTML(p) {
-  const logo = p.logo ? `<img src="${p.logo}" alt="${attr(logoAlt(p))}" loading="lazy">` : `<span class="row__textlogo">${esc(p.name)}</span>`;
+  const logo = p.logo ? `<img src="${p.mono || p.logo}" alt="${attr(logoAlt(p))}" loading="lazy">` : `<span class="row__textlogo">${esc(p.name)}</span>`;
   return `<li class="reveal"><a class="row" href="${caseUrl(p)}" data-id="${p.id}">
       <span class="row__logo" aria-hidden="true">${logo}</span>
-      <span class="row__name">${esc(p.name)}${p.highlight ? `<em>${t('row.highlight')}</em>` : ''}${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${t('panel.wipRow')}</span>` : ''}</span>
+      <span class="row__name">${esc(p.name)}${p.highlight ? `<em>${t('row.highlight')}</em>` : ''}${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${wipLabel(p)}</span>` : ''}</span>
       <span class="row__kind">${esc(L(p.kind))}</span>
       <span class="row__status">${statusText(p)}</span>
       <span class="row__arrow">${arrow}</span>
@@ -253,7 +257,7 @@ function buildCase(p, i) {
         <p class="pg__eyebrow">${esc(eyebrow)}</p>
         <h1 class="pg__title">${esc(p.name)}</h1>
         <p class="pg__lead">${esc(desc)}</p>
-        ${p.wip ? `<div class="wip"><span class="wip-badge"><i></i>${t('panel.wip')}</span><p>${esc(t('panel.wipTxt'))}</p><div class="social-btns">${socialBtns(p)}</div></div>` : ''}
+        ${p.wip ? `<div class="wip"><span class="wip-badge"><i></i>${wipLabel(p)}</span><p>${esc(wipText(p))}</p><div class="social-btns">${wipLinks(p)}</div></div>` : ''}
         <div class="caso__ctas">
           ${p.url ? `<a class="btn btn--light magnetic" href="${attr(p.url)}" target="_blank" rel="noopener"><span>Ver web en vivo</span>${arrowOut}</a>` : p.wip ? '' : `<span class="btn btn--ghost" aria-disabled="true">Todavía no está online</span>`}
           <a class="btn btn--ghost magnetic" href="${WA}?text=${waText}" target="_blank" rel="noopener">Quiero una web así</a>
@@ -312,7 +316,7 @@ function buildCase(p, i) {
 function cardHTML(p) {
   return `<li class="reveal"><a class="card" href="${caseUrl(p)}">
     <div class="card__brand${p.round ? ' is-round' : ''}" style="--brand:${p.brand}" data-ink="${p.ink}">${p.logo ? `<img src="/${p.logo}" alt="${attr(logoAlt(p))}" loading="lazy">` : `<span>${esc(p.name)}</span>`}</div>
-    <div class="card__body"><span class="card__kind">${esc(L(p.kind))}</span><span class="card__name">${esc(p.name)}</span>${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${t('panel.wipRow')}</span>` : ''}<span class="card__status">${statusText(p)} · ${esc(L(p.place))}</span></div>
+    <div class="card__body"><span class="card__kind">${esc(L(p.kind))}</span><span class="card__name">${esc(p.name)}</span>${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${wipLabel(p)}</span>` : ''}<span class="card__status">${statusText(p)} · ${esc(L(p.place))}</span></div>
   </a></li>`;
 }
 function buildIndex() {
@@ -320,7 +324,7 @@ function buildIndex() {
   const groups = [
     ['Webs para alojamientos', 'Hoteles boutique, posadas, cabañas y domos. Demos que diseñé por iniciativa propia para alojamientos reales, para mostrarles cómo podrían recibir reservas directas desde su propia web. <a class="inl" href="/diseno-web-alojamientos">Cómo hago webs para alojamientos</a>.', demos.filter(p => p.sector === 'stay')],
     ['Webs para restaurantes, cafés y pastelerías', 'Bodegones, pizzerías, vermuterías, cafés de especialidad y pastelerías. Demos que diseñé por iniciativa propia para negocios reales, con carta, reservas, pedidos y encargos. <a class="inl" href="/diseno-web-restaurantes">Cómo hago webs para restaurantes</a>.', demos.filter(p => p.sector !== 'stay')],
-    ['Clientes', 'Sitios en producción para negocios reales.', P.filter(p => p.group === 'client')],
+    ['Clientes', t('clients.lead'), P.filter(p => p.group === 'client')],
     ['Proyectos propios', 'Apps, juegos y experimentos propios para probar ideas.', P.filter(p => p.group === 'featured' || p.group === 'lab')]
   ];
   const body = `
@@ -376,7 +380,7 @@ function buildSitemap(urls) {
 
 /* ---------- 8. llms.txt (resumen en texto plano para asistentes de IA) ---------- */
 function buildLlms(svcUrls) {
-  const line = p => `- [${p.name}](${abs(caseUrl(p))}): ${L(p.kind)}, ${L(p.place)}. ${L(p.desc)}${p.url ? ` Web: ${p.url}` : ''}`;
+  const line = p => `- [${p.name}](${abs(caseUrl(p))}): ${L(p.kind)}, ${L(p.place)}. ${L(p.desc)}${p.url ? ` Web: ${p.url}` : p.wip ? ` (${wipLabel(p)}: todavía no está online.)` : ''}`;
   const sec = (h, note, list) => (list.length ? `## ${h}\n\n${note}\n\n${list.map(line).join('\n')}\n\n` : '');
   const txt = `# Alejo Martín Fernández · Diseño y desarrollo web a medida
 

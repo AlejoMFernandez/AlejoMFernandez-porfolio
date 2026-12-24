@@ -23,6 +23,9 @@
     p.social.ig ? `<a class="btn btn--light magnetic" href="${p.social.ig}" target="_blank" rel="noopener">${IG_SVG}<span>Instagram</span></a>` : '',
     p.social.tiktok ? `<a class="btn btn--light magnetic" href="${p.social.tiktok}" target="_blank" rel="noopener">${TT_SVG}<span>TikTok</span></a>` : ''
   ].join('');
+  const wipLabel = () => t('panel.wip');
+  const wipText = p => t(p.social || !p.domain ? 'panel.wipTxt' : 'panel.wipAt');
+  const wipLinks = p => (p.social ? socialBtns(p) : p.domain ? `<a class="btn btn--light magnetic" href="https://${p.domain}" target="_blank" rel="noopener"><span>${p.domain}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>` : '');
   const restStatus = p => p.status.filter(s => s !== 'proposal').map(s => t('st.' + s)).join(' · ');
 
   /* ---------- render ---------- */
@@ -52,11 +55,11 @@
 
   function rowHTML(p) {
     const logo = p.logo
-      ? `<img src="${p.logo}" alt="${logoAlt(p)}" loading="lazy">`
+      ? `<img src="${p.mono || p.logo}" alt="${logoAlt(p)}" loading="lazy">`
       : `<span class="row__textlogo">${p.name}</span>`;
     return `<li class="reveal"><a class="row" href="${caseUrl(p)}" data-id="${p.id}">
       <span class="row__logo" aria-hidden="true">${logo}</span>
-      <span class="row__name">${p.name}${p.highlight ? `<em>${t('row.highlight')}</em>` : ''}${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${t('panel.wipRow')}</span>` : ''}</span>
+      <span class="row__name">${p.name}${p.highlight ? `<em>${t('row.highlight')}</em>` : ''}${p.wip ? `<span class="wip-badge wip-badge--sm"><i></i>${wipLabel(p)}</span>` : ''}</span>
       <span class="row__kind">${L(p.kind)}</span>
       <span class="row__status">${statusText(p)}</span>
       <span class="row__arrow">${arrow}</span>
@@ -177,13 +180,15 @@
     $('#panel-desc').textContent = L(p.desc);
     $('#panel-kind').textContent = L(p.kind);
     $('#panel-place').textContent = L(p.place);
+    $('#panel-did-h').hidden = !(L(p.did) || []).length;
     $('#panel-did').innerHTML = (L(p.did) || []).map(d => `<li>${d}</li>`).join('');
     $('#panel-stackwrap').hidden = !p.stack;
     $('#panel-stack').innerHTML = (p.stack || []).map(s => `<li>${s}</li>`).join('');
     const visit = $('#panel-visit');
     visit.hidden = !p.url; $('#panel-soon').hidden = !!p.url || !!p.wip;
     $('#panel-wip').hidden = !p.wip;
-    $('#panel-social').innerHTML = socialBtns(p);
+    if (p.wip) { $('#panel-wip-tag').textContent = wipLabel(p); $('#panel-wip-txt').textContent = wipText(p); }
+    $('#panel-social').innerHTML = p.wip ? wipLinks(p) : '';
     if (p.url) visit.href = p.url;
     const cs = $('#panel-case'); if (cs) cs.href = caseUrl(p);
     const i = order.indexOf(id);

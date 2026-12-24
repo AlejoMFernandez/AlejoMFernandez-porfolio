@@ -14,7 +14,7 @@ window.I18N = {
     'hero.cta1': 'Ver proyectos', 'hero.cta2': 'Escribime por WhatsApp',
     'hero.role': 'Desarrollador web · Buenos Aires',
     'proj.title': 'Proyectos', 'proj.lead': 'Tocá una marca para ver el proyecto.', 'proj.all': 'Ver todos los proyectos', 'proj.demoNote': 'Las marcadas como DEMO WEB son propuestas que diseñé por iniciativa propia para negocios reales. No son clientes: son webs que armé para mostrarles cómo podría verse su sitio.', 'panel.demo': 'Demo web · propuesta propia, no es un cliente', 'panel.demoNote': 'Esta web la diseñé por mi cuenta para mostrarle al negocio cómo podría ser su sitio. No fue un encargo.',
-    'clients.title': 'Clientes', 'clients.lead': 'Sitios en producción para negocios reales.',
+    'clients.title': 'Clientes', 'clients.lead': 'Sitios para negocios reales, online o en desarrollo.',
     'lab.title': 'Laboratorio', 'lab.lead': 'Proyectos propios para probar ideas: animación, juegos y apps.',
     'about.title': 'Sobre mí',
     'about.p1': 'Soy Alejo, desarrollador web de Villa del Parque, Buenos Aires. Hago sitios a medida para negocios con identidad propia: restaurantes, cafés, marcas y emprendimientos.',
@@ -29,7 +29,7 @@ window.I18N = {
     'contact.copy': 'Copiar', 'contact.copied': 'Copiado',
     'footer.local': 'Hora en Buenos Aires', 'footer.credit': 'Sitio desarrollado por',
     'panel.close': 'Cerrar', 'panel.kind': 'Rubro', 'panel.place': 'Lugar', 'panel.did': 'Qué hice', 'panel.stack': 'Tecnología',
-    'panel.visit': 'Ver web en vivo', 'panel.case': 'Ver la página del proyecto', 'panel.soon': 'Todavía no está online', 'panel.wip': 'En desarrollo', 'panel.wipTxt': 'La web todavía no está online. Mientras tanto, seguilos en sus redes:', 'panel.wipRow': 'En desarrollo', 'panel.prev': 'Anterior', 'panel.next': 'Siguiente',
+    'panel.visit': 'Ver web en vivo', 'panel.case': 'Ver la página del proyecto', 'panel.soon': 'Todavía no está online', 'panel.wip': 'En desarrollo', 'panel.wipTxt': 'La web todavía no está online. Mientras tanto, seguilos en sus redes:', 'panel.wipRow': 'En desarrollo', 'panel.wipAt': "La web nueva está en desarrollo. Va a estar en este link:", 'panel.prev': 'Anterior', 'panel.next': 'Siguiente',
     'tile.view': 'Ver proyecto', 'tile.featured': 'Proyecto propio destacado', 'row.highlight': 'Destacado',
     'st.proposal': 'Demo web', 'st.client': 'Cliente', 'st.own': 'Propio', 'st.dev': 'En desarrollo', 'st.lab': 'Experimento'
   },
@@ -46,7 +46,7 @@ window.I18N = {
     'hero.cta1': 'Ver projetos', 'hero.cta2': 'Fale comigo no WhatsApp',
     'hero.role': 'Desenvolvedor web · Buenos Aires',
     'proj.title': 'Projetos', 'proj.lead': 'Toque em uma marca para ver o projeto.', 'proj.all': 'Ver todos os projetos', 'proj.demoNote': 'As marcadas como DEMO WEB são propostas que criei por iniciativa própria para negócios reais. Não são clientes: são sites que fiz para mostrar como o site deles poderia ficar.', 'panel.demo': 'Demo web · proposta própria, não é cliente', 'panel.demoNote': 'Criei este site por conta própria para mostrar ao negócio como o site dele poderia ser. Não foi uma encomenda.',
-    'clients.title': 'Clientes', 'clients.lead': 'Sites no ar para negócios reais.',
+    'clients.title': 'Clientes', 'clients.lead': 'Sites para negócios reais, no ar ou em desenvolvimento.',
     'lab.title': 'Laboratório', 'lab.lead': 'Projetos próprios para testar ideias: animação, jogos e apps.',
     'about.title': 'Sobre mim',
     'about.p1': 'Sou o Alejo, desenvolvedor web de Villa del Parque, Buenos Aires. Faço sites sob medida para negócios com identidade própria: restaurantes, cafés, marcas e empreendimentos.',
@@ -61,7 +61,7 @@ window.I18N = {
     'contact.copy': 'Copiar', 'contact.copied': 'Copiado',
     'footer.local': 'Horário em Buenos Aires', 'footer.credit': 'Site desenvolvido por',
     'panel.close': 'Fechar', 'panel.kind': 'Segmento', 'panel.place': 'Local', 'panel.did': 'O que eu fiz', 'panel.stack': 'Tecnologia',
-    'panel.visit': 'Ver site no ar', 'panel.case': 'Ver a página do projeto', 'panel.soon': 'Ainda não está no ar', 'panel.wip': 'Em desenvolvimento', 'panel.wipTxt': 'O site ainda não está no ar. Enquanto isso, siga nas redes:', 'panel.wipRow': 'Em desenvolvimento', 'panel.prev': 'Anterior', 'panel.next': 'Próximo',
+    'panel.visit': 'Ver site no ar', 'panel.case': 'Ver a página do projeto', 'panel.soon': 'Ainda não está no ar', 'panel.wip': 'Em desenvolvimento', 'panel.wipTxt': 'O site ainda não está no ar. Enquanto isso, siga nas redes:', 'panel.wipRow': 'Em desenvolvimento', 'panel.wipAt': "O site novo está em desenvolvimento. Vai estar neste link:", 'panel.prev': 'Anterior', 'panel.next': 'Próximo',
     'tile.view': 'Ver projeto', 'tile.featured': 'Projeto próprio em destaque', 'row.highlight': 'Destaque',
     'st.proposal': 'Demo web', 'st.client': 'Cliente', 'st.own': 'Próprio', 'st.dev': 'Em desenvolvimento', 'st.lab': 'Experimento'
   },
@@ -78,7 +78,7 @@ window.I18N = {
     'hero.cta1': 'See projects', 'hero.cta2': 'Message me on WhatsApp',
     'hero.role': 'Web developer · Buenos Aires',
     'proj.title': 'Projects', 'proj.lead': 'Tap a brand to see the project.', 'proj.all': 'See all projects', 'proj.demoNote': 'Projects tagged DEMO SITE are proposals I designed on my own initiative for real businesses. They are not clients: I built them to show each business what its site could look like.', 'panel.demo': 'Demo site · my own proposal, not a client', 'panel.demoNote': 'I designed this site on my own to show the business what its website could look like. It was not commissioned.',
-    'clients.title': 'Clients', 'clients.lead': 'Live sites for real businesses.',
+    'clients.title': 'Clients', 'clients.lead': 'Sites for real businesses, live or in progress.',
     'lab.title': 'Lab', 'lab.lead': 'Side projects to try ideas: animation, games and apps.',
     'about.title': 'About',
     'about.p1': "I'm Alejo, a web developer from Villa del Parque, Buenos Aires. I build custom sites for businesses with a real identity: restaurants, cafés, brands and startups.",
@@ -93,7 +93,7 @@ window.I18N = {
     'contact.copy': 'Copy', 'contact.copied': 'Copied',
     'footer.local': 'Buenos Aires time', 'footer.credit': 'Site developed by',
     'panel.close': 'Close', 'panel.kind': 'Industry', 'panel.place': 'Location', 'panel.did': 'What I did', 'panel.stack': 'Tech',
-    'panel.visit': 'Visit live site', 'panel.case': 'View the project page', 'panel.soon': 'Not online yet', 'panel.wip': 'In progress', 'panel.wipTxt': "The site isn't live yet. Meanwhile, follow them on social media:", 'panel.wipRow': 'In progress', 'panel.prev': 'Previous', 'panel.next': 'Next',
+    'panel.visit': 'Visit live site', 'panel.case': 'View the project page', 'panel.soon': 'Not online yet', 'panel.wip': 'In progress', 'panel.wipTxt': "The site isn't live yet. Meanwhile, follow them on social media:", 'panel.wipRow': 'In progress', 'panel.wipAt': "The new site is in progress. It will be at this link:", 'panel.prev': 'Previous', 'panel.next': 'Next',
     'tile.view': 'View project', 'tile.featured': 'Featured own project', 'row.highlight': 'Featured',
     'st.proposal': 'Demo site', 'st.client': 'Client', 'st.own': 'Own project', 'st.dev': 'In progress', 'st.lab': 'Experiment'
   }
@@ -102,6 +102,8 @@ window.I18N = {
 /*
   group: featured | new | client | lab
   logo: versión a color (se ve sobre `brand`). mono: versión para el estado en reposo (opcional; si falta, se usa `logo` en blanco).
+  wip: true si el sitio todavía no está online (cartel "En desarrollo"). domain: dónde va a estar; sale como botón con link si no hay `social`.
+    Cuando salga: poner `url`, sacar `wip`, `domain` y el status 'dev', y correr `node build.js`.
   ink: 'light' si el texto sobre `brand` va claro, 'dark' si va oscuro.
   Reel (opcional): video: 'video/paozito.mp4', poster: 'video/paozito.jpg', ig: 'https://www.instagram.com/reel/...'
     Si el proyecto tiene `video`, el panel se abre ancho con el celular a la izquierda.
@@ -116,7 +118,7 @@ window.POSTS = [
   { url: 'https://instagram.com/alejomf.dev', img: '', brand: '#EE8FA4', logo: 'img/logos/lpr.webp' }
 ];
 
-window.RIBBON = ['fulvo', 'paozito', 'puraa', 'maravela', 'franza', 'enero', 'bodega', 'pintor', 'lpr', 'alacena', 'ariana', 'meat', 'weiss', 'fede', 'oss', 'pepe', 'bodegon', 'granozero', 'tramaestudio', 'trama', 'polyfuse', 'condor'];
+window.RIBBON = ['fulvo', 'paozito', 'puraa', 'maravela', 'franza', 'enero', 'bodega', 'pintor', 'lpr', 'alacena', 'ariana', 'velez', 'meat', 'weiss', 'fede', 'oss', 'solubles-montecristo', 'pepe', 'cacao-speedy', 'bodegon', 'granozero', 'tramaestudio', 'trama', 'polyfuse', 'condor'];
 
 window.PROJECTS = [
   {
@@ -1028,6 +1030,51 @@ window.PROJECTS = [
       es: ['Primera web del negocio', 'Landing page', 'Contacto directo'],
       pt: ['Primeiro site do negócio', 'Landing page', 'Contato direto'],
       en: ["The business's first website", 'Landing page', 'Direct contact']
+    }
+  },
+  /* Grupo Epifanio Jiménez e Hijos S.A. (Monte Cristo, Córdoba): tres marcas del mismo cliente. */
+  {
+    id: 'velez', name: 'Velez', group: 'client', status: ['client', 'dev'], year: 2026, url: '', wip: true, domain: 'megustavelez.com.ar',
+    brand: '#FFD21F', ink: 'dark', logo: 'img/logos/velez.webp', mono: 'img/logos/velez-mono.webp',
+    kind: { es: 'Marca de alimentos', pt: 'Marca de alimentos', en: 'Food brand' },
+    place: { es: 'Monte Cristo, Córdoba', pt: 'Monte Cristo, Córdoba (Argentina)', en: 'Monte Cristo, Córdoba' },
+    desc: {
+      es: 'Una marca cordobesa de toda la vida, con una web tan alegre como su logo. Rediseño completo del sitio, pensado como vidriera de sus cafés, tés, mate cocido, postres y especias.',
+      pt: 'Uma marca tradicional de Córdoba, com um site tão alegre quanto o logo. Redesign completo, pensado como vitrine dos seus cafés, chás, sobremesas e temperos.',
+      en: 'A long-standing Córdoba brand, with a website as cheerful as its logo. A full redesign, built as a showcase for its coffees, teas, desserts and spices.'
+    },
+    did: {
+      es: ['Rediseño lúdico, con productos recortados tipo sticker y mucho movimiento', 'Catálogo de productos editable desde un panel propio', 'Lista de productos descargable', 'Sección "12 meses, 12 razones" para el calendario 2027 de la marca'],
+      pt: ['Redesign divertido, com produtos recortados como adesivos e muito movimento', 'Catálogo de produtos editável em um painel próprio', 'Lista de produtos para baixar', 'Seção "12 meses, 12 razões" para o calendário 2027 da marca'],
+      en: ['Playful redesign, with sticker-style product cutouts and lots of motion', 'Product catalog the brand edits from its own dashboard', 'Downloadable product list', '"12 months, 12 reasons" section for the brand\'s 2027 calendar']
+    }
+  },
+  {
+    id: 'solubles-montecristo', name: 'Solubles Monte Cristo', group: 'client', status: ['client', 'dev'], year: 2026, url: '', wip: true, domain: 'solublesmontecristo.com.ar',
+    seoTitle: 'Web para Solubles Monte Cristo (fábrica de leche en polvo)',
+    brand: '#E6F2FB', ink: 'dark', logo: 'img/logos/solubles-montecristo.webp', mono: 'img/logos/solubles-montecristo-mono.webp',
+    kind: { es: 'Industria láctea', pt: 'Indústria de laticínios', en: 'Dairy manufacturer' },
+    place: { es: 'Monte Cristo, Córdoba', pt: 'Monte Cristo, Córdoba (Argentina)', en: 'Monte Cristo, Córdoba' },
+    desc: {
+      es: 'Una fábrica de leche en polvo de Córdoba, contada del campo a tu mesa. Landing institucional para sus dos marcas: Lácteos Monte Cristo y Monte Lácteos.',
+      pt: 'Uma fábrica de leite em pó de Córdoba, contada do campo até a sua mesa. Landing page institucional para as suas duas marcas: Lácteos Monte Cristo e Monte Lácteos.',
+      en: 'A powdered milk factory in Córdoba, told from the field to your table. A company landing page for its two brands: Lácteos Monte Cristo and Monte Lácteos.'
+    },
+    did: {
+      es: ['Paleta y tipografía definidas desde cero', 'Landing con SEO por sección', 'Ficha de productos con sus presentaciones', 'El proceso en 4 pasos y contacto para comercios y distribuidores'],
+      pt: ['Paleta e tipografia definidas do zero', 'Landing page com SEO por seção', 'Ficha de produtos com as suas apresentações', 'O processo em 4 passos e contato para lojas e distribuidores'],
+      en: ['Color palette and typography defined from scratch', 'Landing page with section-by-section SEO', 'Product sheet with every pack size', 'The process in 4 steps, plus contact for shops and distributors']
+    }
+  },
+  {
+    id: 'cacao-speedy', name: 'Cacao Speedy', group: 'client', status: ['client', 'dev'], year: 2026, url: '', wip: true, domain: 'cacaospeedy.com.ar',
+    brand: '#1E86C8', ink: 'light', logo: 'img/logos/cacao-speedy.webp', mono: 'img/logos/cacao-speedy-mono.webp',
+    kind: { es: 'Cacao en polvo', pt: 'Cacau em pó', en: 'Cocoa powder' },
+    place: { es: 'Monte Cristo, Córdoba', pt: 'Monte Cristo, Córdoba (Argentina)', en: 'Monte Cristo, Córdoba' },
+    desc: {
+      es: 'El cacao en polvo de la misma familia de marcas que Velez y Solubles Monte Cristo. Landing con SEO para sus tres productos, todavía en desarrollo.',
+      pt: 'O cacau em pó da mesma família de marcas da Velez e da Solubles Monte Cristo. Landing page com SEO para os seus três produtos, ainda em desenvolvimento.',
+      en: 'The cocoa powder from the same family of brands as Velez and Solubles Monte Cristo. A landing page with SEO for its three products, still in progress.'
     }
   },
   {
